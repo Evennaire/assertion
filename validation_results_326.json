@@ -1,0 +1,2950 @@
+{
+  "metrics": {
+    "accuracy": 0.8282208588957055,
+    "precision": 0.968503937007874,
+    "recall": 0.8367346938775511,
+    "f1_score": 0.8978102189781023,
+    "total_samples": 326,
+    "correct_predictions": 270,
+    "true_positives": 246,
+    "false_positives": 8,
+    "true_negatives": 24,
+    "false_negatives": 48
+  },
+  "detailed_results": [
+    {
+      "index": 0,
+      "validation_target": "确认存在【选择玩法开播】按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a red button labeled '选择玩法开播' (Choose Game Mode to Start Live) at the bottom of the screen, which matches the specified validation target.",
+      "image_path": "assert_data/326/images/1760597645.363292_d56f22f9_e22c529f-f1d5-42fd-be4a-bf63c3e80cad_step_5_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 1,
+      "validation_target": "底部导航存在【直播】按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "底部导航栏中存在【直播】按钮，符合验证目标。",
+      "image_path": "assert_data/326/images/1760597645.363292_d56f22f9_e22c529f-f1d5-42fd-be4a-bf63c3e80cad_step_3_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 2,
+      "validation_target": "小说主页面内容包含：今日已赚、我的书架或者推荐小说",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The mobile screenshot shows the current page contains the section '今日已赚0金币' which indicates the user's earnings for the day. Additionally, there is a section labeled '推荐小说' which lists recommended novels, meeting the specified validation target.",
+      "image_path": "assert_data/326/images/1760597339.912395_AYIJFMU8LJRWR8RO_db618c65-4fbb-45bd-8f90-863b0a5a26d1_step_6_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 3,
+      "validation_target": "搜索落地页出现\"看小说赚金币，免费看小说 金币赚到翻\"的红色封面",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在当前的移动截图中，搜索结果页面顶部有一个红色的广告横幅，上面写着'看小说赚金币，免费看小说 金币赚到翻'，符合验证目标描述。",
+      "image_path": "assert_data/326/images/1760597339.912395_AYIJFMU8LJRWR8RO_db618c65-4fbb-45bd-8f90-863b0a5a26d1_step_4_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 4,
+      "validation_target": "右下角紫色活动挂件“星光有你”为展开状态（可见完整卡片，而非仅显示竖向“展开”标签）",
+      "ground_truth": true,
+      "prediction": false,
+      "llm_reason": "右下角紫色活动挂件“星光有你”显示为折叠状态，仅显示竖向“展开”标签，未显示完整卡片内容。",
+      "image_path": "assert_data/326/images/1760596573.814715_10AF3C018L001RU_17af7eb9-229e-4bef-9277-c95ea6ccefc8_step_13_3_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 5,
+      "validation_target": "校验第二排展示分享渠道，包含：私信朋友、微信朋友、微信朋友圈、QQ朋友、QQ空间、新浪微博",
+      "ground_truth": false,
+      "prediction": true,
+      "llm_reason": "第二排展示的分享渠道包括：私信朋友、微信朋友、微信朋友圈、QQ朋友、QQ空间、新浪微博，完全符合验证目标。",
+      "image_path": "assert_data/326/images/1760596824.907097_AYIJFMU8LJRWR8RO_dcb63176-6692-477d-b93f-f41d2396237d_step_9_2_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 6,
+      "validation_target": "确认已进入快手直播间且页面右下角可见活动挂件（展开或收起任一状态）",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面右下角有活动挂件，显示为“星光有你”，且有展开和收起的图标，表明已进入快手直播间且页面右下角可见活动挂件。",
+      "image_path": "assert_data/326/images/1760596573.814715_10AF3C018L001RU_17af7eb9-229e-4bef-9277-c95ea6ccefc8_step_11_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 7,
+      "validation_target": "校验第一排展示好友头像",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "第一排展示了五个好友头像，符合验证目标要求。",
+      "image_path": "assert_data/326/images/1760596824.907097_AYIJFMU8LJRWR8RO_dcb63176-6692-477d-b93f-f41d2396237d_step_7_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 8,
+      "validation_target": "确认页面中出现搜索结果",
+      "ground_truth": false,
+      "prediction": false,
+      "llm_reason": "当前页面显示的是搜索结果为空，没有相关直播内容。",
+      "image_path": "assert_data/326/images/1760596897.349054_708dcf31_dfe6f5c3-19d0-40e7-a6cf-469f956ca082_step_5_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 9,
+      "validation_target": "验证屏幕中央展示生成的海报，底部横排展示海报分享渠道：微信好友,微信朋友圈,QQ好友,QQ空间,保存到本地5个分享渠道",
+      "ground_truth": false,
+      "prediction": false,
+      "llm_reason": "屏幕中央展示的海报中没有显示任何分享渠道。底部横排展示的分享渠道只有“下载到本地”，缺少微信好友,微信朋友圈,QQ好友,QQ空间等分享渠道。",
+      "image_path": "assert_data/326/images/1760596721.297573_1A121FDF6000WE_f1163709-6e8a-40d9-a096-c9193a1c4219_step_9_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 10,
+      "validation_target": "确认页面显示搜索结果：页面中至少存在带“直播中”标签的视频卡片或多个与“直播”相关的条目，表明搜索词“直播”已返回结果",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面中存在多个带“直播中”标签的视频卡片，表明搜索词“直播”已返回结果。",
+      "image_path": "assert_data/326/images/1760596573.814715_10AF3C018L001RU_17af7eb9-229e-4bef-9277-c95ea6ccefc8_step_7_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 11,
+      "validation_target": "出现分享面板",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a '一键分享至' (One-click share to) panel with various options for sharing content, which matches the specified validation target.",
+      "image_path": "assert_data/326/images/1760596721.297573_1A121FDF6000WE_f1163709-6e8a-40d9-a096-c9193a1c4219_step_7_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 12,
+      "validation_target": "确认展示\"粉丝团梗表情\"栏，并且评论输入框上方【笑死】不展示\"解锁\"字样",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在当前屏幕中，可以看到'粉丝团季卡'下方有'笑死'和'啊??'两个表情按钮，没有显示'解锁'字样。评论输入框上方的'笑死'按钮也没有显示'解锁'字样。因此，该目标条件已满足。",
+      "image_path": "assert_data/326/images/1760596191.380102_d56f22f9_01213bae-0ded-438b-ac43-58636d2a6741_step_11_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 13,
+      "validation_target": "判断进入小说主页。小说主页面内容包含：今日已赚、我的书架或者推荐小说",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The current mobile screenshot shows the main page of a novel app. It includes the section '今日已赚' (Today's Earnings), a button to sign in for rewards, and a section for recommended novels. These elements match the specified validation target.",
+      "image_path": "assert_data/326/images/1760596389.00055_AYIJFMU8LJRWR8RO_aab58792-ae33-401b-b23f-ed2bfa9fcaf2_step_6_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 14,
+      "validation_target": "搜索落地页出现\"看小说赚金币，免费看小说 金币赚到翻\"的红色封面",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在当前的移动屏幕截图中，搜索结果页面的顶部有一个红色的广告框，上面写着'看小说赚金币，免费看小说 金币赚到翻'，这符合验证目标中提到的条件。",
+      "image_path": "assert_data/326/images/1760596389.00055_AYIJFMU8LJRWR8RO_aab58792-ae33-401b-b23f-ed2bfa9fcaf2_step_4_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 15,
+      "validation_target": "确认进入直播间页面",
+      "ground_truth": true,
+      "prediction": false,
+      "llm_reason": "当前屏幕显示的是一个直播间的聊天界面，但并未显示直播间的具体内容或视频流，因此无法确认是否已经进入直播间页面。",
+      "image_path": "assert_data/326/images/1760596191.380102_d56f22f9_01213bae-0ded-438b-ac43-58636d2a6741_step_5_1_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 16,
+      "validation_target": "视频显示红色红包挂件，并且视频正常播放",
+      "ground_truth": true,
+      "prediction": false,
+      "llm_reason": "视频中没有显示红色红包挂件，且视频正在正常播放，但无法从截图中确认视频是否在播放中。",
+      "image_path": "assert_data/326/images/1760595693.444007_a8a1dcda_e59423e2-824e-4b71-a171-289ecdc2f646_step_8_2_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 17,
+      "validation_target": "第二排展示分享渠道，包含：私信朋友、微信朋友、微信朋友圈、QQ朋友、QQ空间、新浪微博",
+      "ground_truth": false,
+      "prediction": true,
+      "llm_reason": "第二排展示的分享渠道包括：私信朋友、微信朋友、微信朋友圈、QQ朋友、QQ空间、新浪微博，完全符合验证目标。",
+      "image_path": "assert_data/326/images/1760595960.638592_AYIJFMU8LJRWR8RO_f169f86e-094d-48f9-944f-e36f5a4d7a05_step_6_2_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 18,
+      "validation_target": "出现分享面板",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a '一键分享至' (One-click share to) panel with various options for sharing content, which matches the specified validation target.",
+      "image_path": "assert_data/326/images/1760596107.923267_1A121FDF6000WE_abd1ef71-fb5b-4b63-bfc2-0a36e4ce12d8_step_5_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 19,
+      "validation_target": "分享面板第一排展示好友头像",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "分享面板第一排确实展示了好友头像，包括'ZZZfy_'、'啊啊哈...'、'猫猫日常'、'乐欢的陈...'、'江湖隐士'。",
+      "image_path": "assert_data/326/images/1760595960.638592_AYIJFMU8LJRWR8RO_f169f86e-094d-48f9-944f-e36f5a4d7a05_step_4_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 20,
+      "validation_target": "视频播放中出现【点击进入直播间】的提示语并且未显示\"红色红包挂件\"元素",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "当前屏幕显示了【点击进入直播间】的提示语，且未显示任何红色红包挂件元素。",
+      "image_path": "assert_data/326/images/1760595693.444007_a8a1dcda_e59423e2-824e-4b71-a171-289ecdc2f646_step_5_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 21,
+      "validation_target": "确认进入直播间页面",
+      "ground_truth": true,
+      "prediction": false,
+      "llm_reason": "当前屏幕显示的是一个直播间的列表页面，而不是具体进入了一个直播间。页面顶部有直播间列表的标题和直播间缩略图，但没有显示具体的直播间内容或进入直播间的操作按钮。",
+      "image_path": "assert_data/326/images/1760595686.83875_d56f22f9_db22d713-aa26-4cee-96c4-e4f9062e926d_step_5_1_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 22,
+      "validation_target": "验证活动挂件处于展开态：页面右下角可见紫色活动面板“星光有你”且面板内容（标题、倒计时、集星光按钮）可读/可见，表示活动挂件为展开状态",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面右下角紫色活动面板“星光有你”清晰可见，面板内包含标题、倒计时和集星光按钮，表明活动挂件处于展开状态。",
+      "image_path": "assert_data/326/images/1760595165.983117_5e21c815_50c4d874-6219-4ded-96ed-53f6a37cf461_step_12_3_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 23,
+      "validation_target": "当前页面为直播间，且右侧展示已展开的活动挂件（可见“收起”按钮或更大活动面板）",
+      "ground_truth": false,
+      "prediction": false,
+      "llm_reason": "当前页面显示的是直播列表页面，右侧展示的是直播活动挂件，但没有显示‘收起’按钮或更大活动面板。",
+      "image_path": "assert_data/326/images/1760595162.888101_10AF3C018L001RU_902d1914-0cd9-4c56-8ee9-7cd69a9778e9_step_12_3_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 24,
+      "validation_target": "确认已进入直播间且页面右下角存在活动挂件（挂件可能为展开状态：底部横向显示活动名称；或收起状态：右下竖向显示活动名称）",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面右下角存在活动挂件，显示为展开状态，底部横向显示活动名称 '星光有你'。",
+      "image_path": "assert_data/326/images/1760595165.983117_5e21c815_50c4d874-6219-4ded-96ed-53f6a37cf461_step_10_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 25,
+      "validation_target": "确认已进入快手App的直播间页面，等待5s且页面右下角存在活动挂件（紫色“星光有你”面板，包含剩余星光值/倒计时/集星光值提示）",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a live streaming page from the Kuaishou app. The bottom right corner contains a purple '星光有你' panel with the remaining starlight value (400), countdown timer (14:00), and a prompt to collect starlight for flow. This matches the specified validation target.",
+      "image_path": "assert_data/326/images/1760595166.210715_10CF9C1SCM002CT_261cf2f5-0f16-4db1-96f2-3ceed1f37a0f_step_8_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 26,
+      "validation_target": "确认已进入直播间且页面右下角有活动挂件（挂件可能展开为横向显示活动名称或收起为竖向显示活动名称）",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a live streaming interface with a group of performers in the center. The bottom right corner of the screen has a purple activity banner with the text '星光有你' (Starlight with You), which is a horizontal display of the activity name. This confirms that the user is in a live stream and the activity banner is present as required.",
+      "image_path": "assert_data/326/images/1760595162.888101_10AF3C018L001RU_902d1914-0cd9-4c56-8ee9-7cd69a9778e9_step_8_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 27,
+      "validation_target": "确认页面显示与关键词\"直播\"相关的搜索结果：页面中可见多个带“直播中”标识的直播缩略图或条目（例如左上角和右上角缩略图均显示“直播中”标识），且页面顶部搜索框仍显示“直播”",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面顶部搜索框显示“直播”，页面中多个缩略图或条目显示“直播中”标识，符合验证目标。",
+      "image_path": "assert_data/326/images/1760595165.983117_5e21c815_50c4d874-6219-4ded-96ed-53f6a37cf461_step_5_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 28,
+      "validation_target": "页面包含与“直播”相关的搜索结果：至少出现一条带有“直播中”标签的结果卡片或多个直播结果列表项",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面中包含多个带有“直播中”标签的结果卡片，符合验证目标。",
+      "image_path": "assert_data/326/images/1760595166.210715_10CF9C1SCM002CT_261cf2f5-0f16-4db1-96f2-3ceed1f37a0f_step_4_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 29,
+      "validation_target": "页面中出现搜索结果（包含多个带有“直播中”标签的视频/直播卡片，且页面顶部显示搜索词“直播”）",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面顶部显示搜索词“直播”，页面中出现多个带有“直播中”标签的视频/直播卡片，符合验证目标。",
+      "image_path": "assert_data/326/images/1760595162.888101_10AF3C018L001RU_902d1914-0cd9-4c56-8ee9-7cd69a9778e9_step_5_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 30,
+      "validation_target": "出现分享面板",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a '一键分享至' (One-click share to) panel with various options for sharing content, which meets the specified validation target of an appearance of a share panel.",
+      "image_path": "assert_data/326/images/1760595245.154747_1A121FDF6000WE_8a61d701-86c0-4daf-868d-5496f68690b1_step_5_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 31,
+      "validation_target": "确认进入直播间页面",
+      "ground_truth": true,
+      "prediction": false,
+      "llm_reason": "当前屏幕显示的是一个直播间的聊天界面，但并未显示直播间的内容或视频流，因此无法确认是否已经进入直播间页面。",
+      "image_path": "assert_data/326/images/1760594947.912974_d56f22f9_3a0d3827-3938-40af-b30b-f8b8ca67fa85_step_5_1_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 32,
+      "validation_target": "确认已退出直播间",
+      "ground_truth": false,
+      "prediction": false,
+      "llm_reason": "The screenshot shows a live broadcast indicator with the text \"直播中\" (Live) in the top right corner, indicating that the user is still in the live broadcast room.",
+      "image_path": "assert_data/326/images/1760591778.869697_d56f22f9_e20c9e73-d1ed-4e4a-bf1a-9450170e6b66_step_24_7_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 33,
+      "validation_target": "半屏面板右上角有【关闭工具】",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在当前屏幕的半屏面板右上角确实有一个【关闭工具】按钮。",
+      "image_path": "assert_data/326/images/1760591778.869697_d56f22f9_e20c9e73-d1ed-4e4a-bf1a-9450170e6b66_step_18_6_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 34,
+      "validation_target": "确认玩法页面为半屏页面",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The current screenshot shows a pop-up window with the title '热气球' (Hot Air Balloon) covering half of the screen, which aligns with the validation target of a half-screen page for the game玩法 (play) page.",
+      "image_path": "assert_data/326/images/1760591778.869697_d56f22f9_e20c9e73-d1ed-4e4a-bf1a-9450170e6b66_step_17_5_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 35,
+      "validation_target": "【互动工具】tab被选中",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在当前屏幕中，【互动工具】标签被选中，其下方的标签栏显示了多个互动工具选项，如“提互动”、“促付费”、“趣味挑战”、“主播辅助”等，这表明【互动工具】tab已经被选中。",
+      "image_path": "assert_data/326/images/1760591778.869697_d56f22f9_e20c9e73-d1ed-4e4a-bf1a-9450170e6b66_step_14_4_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 36,
+      "validation_target": "【互动玩法】页面有【互动工具】tab按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在当前的【互动玩法】页面中，可以看到【互动工具】tab按钮位于页面中部，右侧有搜索图标，这符合验证目标中提到的【互动玩法】页面有【互动工具】tab按钮的条件。",
+      "image_path": "assert_data/326/images/1760591778.869697_d56f22f9_e20c9e73-d1ed-4e4a-bf1a-9450170e6b66_step_12_3_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 37,
+      "validation_target": "页面有【互动玩法】",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在当前屏幕的底部导航栏中，有一个标签为【互动玩法】，并且该标签上有一个红色的圆角矩形，内有白色文字“上新”，这表明【互动玩法】标签存在且满足互动玩法的验证条件。",
+      "image_path": "assert_data/326/images/1760591778.869697_d56f22f9_e20c9e73-d1ed-4e4a-bf1a-9450170e6b66_step_10_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 38,
+      "validation_target": "确认有【开始视频直播】按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a pink button labeled \"开始视频直播\" (Start Video Live) at the bottom center of the screen, which matches the specified validation target.",
+      "image_path": "assert_data/326/images/1760591778.869697_d56f22f9_e20c9e73-d1ed-4e4a-bf1a-9450170e6b66_step_5_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 39,
+      "validation_target": "确认屏幕变为横屏展示",
+      "ground_truth": true,
+      "prediction": false,
+      "llm_reason": "当前屏幕仍然是竖屏展示，没有变为横屏。",
+      "image_path": "assert_data/326/images/1760590744.323955_d56f22f9_db9ecd58-7dcb-4f20-9cbb-f4c11e6c897e_step_16_4_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 40,
+      "validation_target": "确认找到【旋转屏幕】",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在当前屏幕的底部工具栏中，有一个图标显示为旋转屏幕，其标签为“旋转屏幕”，符合验证目标的要求。",
+      "image_path": "assert_data/326/images/1760590744.323955_d56f22f9_db9ecd58-7dcb-4f20-9cbb-f4c11e6c897e_step_13_3_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 41,
+      "validation_target": "确认下方有王者荣耀等标签页",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在当前屏幕的标签页中，可以看到王者荣耀、和平精英、英雄联盟等标签页，符合验证目标。",
+      "image_path": "assert_data/326/images/1760590744.323955_d56f22f9_db9ecd58-7dcb-4f20-9cbb-f4c11e6c897e_step_9_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 42,
+      "validation_target": "确认\"直播广场抽屉浮层\"中有推荐，精选等标签页",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在当前截图中，可以看到标签页有'推荐'、'精选'、'颜值'、'弹幕'和'新主播'，符合验证目标中提到的标签页。",
+      "image_path": "assert_data/326/images/1760590744.323955_d56f22f9_db9ecd58-7dcb-4f20-9cbb-f4c11e6c897e_step_4_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 43,
+      "validation_target": "确认页面是九宫格直播间页面",
+      "ground_truth": false,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a mobile app interface with a九宫格布局，包含多个主播头像和昵称，符合九宫格直播间页面的特征。",
+      "image_path": "assert_data/326/images/1760589819.174903_d56f22f9_79b1dad3-0eea-4715-82d1-124173d8fd05_step_14_4_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 44,
+      "validation_target": "确认分类标签中存在【九宫格】按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在截图中，分类标签区域的最后一个标签显示为【九宫格】，符合验证目标。",
+      "image_path": "assert_data/326/images/1760589819.174903_d56f22f9_79b1dad3-0eea-4715-82d1-124173d8fd05_step_8_3_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 45,
+      "validation_target": "确认有【直播榜】tab",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The mobile screenshot shows a tab labeled '直播榜' (Live Ranking) in the navigation bar, which confirms the presence of the specified tab.",
+      "image_path": "assert_data/326/images/1760589819.174903_d56f22f9_79b1dad3-0eea-4715-82d1-124173d8fd05_step_3_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 46,
+      "validation_target": "确认右上角有搜索按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在右上角确实有一个搜索按钮（放大镜图标）",
+      "image_path": "assert_data/326/images/1760589819.174903_d56f22f9_79b1dad3-0eea-4715-82d1-124173d8fd05_step_1_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 47,
+      "validation_target": "确认页面有白色半屏面板同时页面中没有'节目单'",
+      "ground_truth": false,
+      "prediction": false,
+      "llm_reason": "页面中存在白色半屏面板，但没有'节目单'文本。",
+      "image_path": "assert_data/326/images/1760588679.771465_d56f22f9_897debd9-2668-48cb-b8d7-65fce00f6021_step_19_3_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 48,
+      "validation_target": "页面存在【互动玩法】按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在当前屏幕的底部导航栏中，【互动玩法】按钮清晰可见，符合验证目标。",
+      "image_path": "assert_data/326/images/1760588679.771465_d56f22f9_897debd9-2668-48cb-b8d7-65fce00f6021_step_13_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 49,
+      "validation_target": "页面包含【开始视频直播】按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a red button labeled \"开始视频直播\" (Start Video Live) at the bottom center of the screen, which matches the specified validation target.",
+      "image_path": "assert_data/326/images/1760588679.771465_d56f22f9_897debd9-2668-48cb-b8d7-65fce00f6021_step_7_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 50,
+      "validation_target": "视频显示\"红色红包挂件\"元素，并且视频正常播放",
+      "ground_truth": false,
+      "prediction": false,
+      "llm_reason": "当前屏幕中没有显示红色红包挂件，且视频并未正常播放，因为视频内容显示的是两个人在仓库中展示衣物，没有显示红包挂件。",
+      "image_path": "assert_data/326/images/1760588050.51168_a8a1dcda_cb9a76bc-a302-4793-8349-be04f5e69ae1_step_15_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 51,
+      "validation_target": "视频播放中出现【点击进入直播间】的提示语并且未显示\"红色红包挂件\"元素",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "当前屏幕显示了【点击进入直播间】的提示语，且未显示任何红色红包挂件元素。",
+      "image_path": "assert_data/326/images/1760588050.51168_a8a1dcda_cb9a76bc-a302-4793-8349-be04f5e69ae1_step_9_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 52,
+      "validation_target": "当前页面是超粉团页面",
+      "ground_truth": false,
+      "prediction": false,
+      "llm_reason": "当前页面显示的是粉丝团页面，而不是超粉团页面。页面顶部的标签显示的是'粉丝团'，而不是'超粉团'。",
+      "image_path": "assert_data/326/images/1760588273.046178_AYIJFMU8LJRWR8RO_251ad86c-3a10-4635-94cf-40c186025ec7_step_5_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 53,
+      "validation_target": "成功进入直播间",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a live streaming interface with a video playing, chat messages, and user interaction elements, indicating that the user has successfully entered a live stream.",
+      "image_path": "assert_data/326/images/1760588273.046178_AYIJFMU8LJRWR8RO_251ad86c-3a10-4635-94cf-40c186025ec7_step_3_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 54,
+      "validation_target": "页面存在【互动玩法】按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在当前屏幕的底部导航栏中，有一个标签为【互动玩法】的按钮，符合验证目标。",
+      "image_path": "assert_data/326/images/1760587475.8018_d56f22f9_c12f849a-4d74-475a-bd52-3c7830e5cdfe_step_10_3_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 55,
+      "validation_target": "确认有【开始视频直播】按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a red button labeled \"开始视频直播\" (Start Video Live) at the bottom center of the screen, which matches the specified validation target.",
+      "image_path": "assert_data/326/images/1760587475.8018_d56f22f9_c12f849a-4d74-475a-bd52-3c7830e5cdfe_step_6_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 56,
+      "validation_target": "底部导航存在【直播】按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "底部导航栏中存在【直播】按钮，符合验证目标。",
+      "image_path": "assert_data/326/images/1760587475.8018_d56f22f9_c12f849a-4d74-475a-bd52-3c7830e5cdfe_step_4_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 57,
+      "validation_target": "页面存在\"添加账号\"的按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在当前屏幕中，可以看到一个带有加号的圆形按钮，旁边的文字是“添加账号”，这符合验证目标中提到的“添加账号”的按钮存在。",
+      "image_path": "assert_data/326/images/1760586064.181514_a8a1dcda_df1c4f83-6694-4aea-9176-38022aba101b_step_29_4_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 58,
+      "validation_target": "出现分享面板",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a '一键分享至' (One-click share to) panel with various options for sharing the content, which meets the specified validation target.",
+      "image_path": "assert_data/326/images/1760587523.719854_1A121FDF6000WE_03d0b9ad-6ab2-4d59-94dc-da5ecb413d02_step_4_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 59,
+      "validation_target": "确认右侧有【清屏】按钮",
+      "ground_truth": false,
+      "prediction": false,
+      "llm_reason": "右侧没有【清屏】按钮，而是有一个【取消】按钮。",
+      "image_path": "assert_data/326/images/1760586861.031322_d56f22f9_02d6adfe-6d64-4d1b-aeef-ff7507577443_step_10_3_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 60,
+      "validation_target": "视频显示\"红色红包挂件\"元素，并且视频正常播放",
+      "ground_truth": true,
+      "prediction": false,
+      "llm_reason": "当前屏幕中没有显示红色红包挂件，且视频并未显示正在播放的状态。",
+      "image_path": "assert_data/326/images/1760586064.181514_a8a1dcda_df1c4f83-6694-4aea-9176-38022aba101b_step_19_3_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 61,
+      "validation_target": "断言进入超粉团页面",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "当前屏幕显示的是超粉团页面，用户可以查看超粉团成员数量、达成成就奖励以及礼物特权等信息。",
+      "image_path": "assert_data/326/images/1760586700.921609_AYIJFMU8LJRWR8RO_a18653f2-f268-4487-83c3-46ba9dcf726a_step_9_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 62,
+      "validation_target": "确认存在【选择玩法开播】按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a red button labeled \"选择玩法开播\" (Choose Game Mode to Start Live) at the bottom of the screen, which matches the specified validation target.",
+      "image_path": "assert_data/326/images/1760586861.031322_d56f22f9_02d6adfe-6d64-4d1b-aeef-ff7507577443_step_4_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 63,
+      "validation_target": "底部导航栏存在【直播】按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "底部导航栏存在【直播】按钮，且带有'LIVE'标签，符合验证目标。",
+      "image_path": "assert_data/326/images/1760586861.031322_d56f22f9_02d6adfe-6d64-4d1b-aeef-ff7507577443_step_2_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 64,
+      "validation_target": "成功进入直播间",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a live streaming interface with a video playing, comments, and user interaction elements, indicating that the user has successfully entered a live stream.",
+      "image_path": "assert_data/326/images/1760586700.921609_AYIJFMU8LJRWR8RO_a18653f2-f268-4487-83c3-46ba9dcf726a_step_3_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 65,
+      "validation_target": "确认直播间评论区展示【笑死】表情包评论",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在直播间评论区中，可以看到用户多次评论了【笑死】表情包，符合验证目标。",
+      "image_path": "assert_data/326/images/1760585900.169141_d56f22f9_66311782-8723-4a43-a23d-ac804e6eeaba_step_15_3_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 66,
+      "validation_target": "当前页面视频播放中出现【点击进入直播间】的提示语并且未显示'红色红包挂件'元素",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "当前页面视频播放中确实出现了【点击进入直播间】的提示语，并且未显示'红色红包挂件'元素。",
+      "image_path": "assert_data/326/images/1760586064.181514_a8a1dcda_df1c4f83-6694-4aea-9176-38022aba101b_step_6_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 67,
+      "validation_target": "确认展示\"粉丝团梗表情\"栏同时评论输入框上方【笑死】不展示\"解锁\"字样",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在当前屏幕中，评论输入框上方的【笑死】表情栏没有显示“解锁”字样，同时粉丝团梗表情栏（包含多个互动表情）在评论输入框上方展示。这符合验证目标的要求。",
+      "image_path": "assert_data/326/images/1760585900.169141_d56f22f9_66311782-8723-4a43-a23d-ac804e6eeaba_step_12_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 68,
+      "validation_target": "快手极速版成功打开",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows the interface of the Kuaishou app, which is a popular Chinese social media platform. The presence of typical Kuaishou elements such as the navigation bar, video content, and interaction icons confirms that the app is successfully opened.",
+      "image_path": "assert_data/326/images/1760586064.181514_a8a1dcda_df1c4f83-6694-4aea-9176-38022aba101b_step_3_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 69,
+      "validation_target": "确认进入直播间页面",
+      "ground_truth": true,
+      "prediction": false,
+      "llm_reason": "当前屏幕显示的是一个直播间的聊天界面，但没有显示直播间的内容或视频流，因此无法确认是否已经进入直播间页面。",
+      "image_path": "assert_data/326/images/1760585900.169141_d56f22f9_66311782-8723-4a43-a23d-ac804e6eeaba_step_5_1_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 70,
+      "validation_target": "当前在激励页面",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a mobile app interface with various tasks and rewards related to watching videos and live streams, which indicates that the user is currently on an incentive page.",
+      "image_path": "assert_data/326/images/1760584962.321906_AYIJFMU8LJRWR8RO_2334753b-2bfa-4f96-91c0-2eef032538cb_step_6_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 71,
+      "validation_target": "看到激励挂件",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在截图中，可以看到一个红色的激励挂件图标，位于屏幕左上角，旁边有+24的提示，表明有24个激励挂件可以领取。",
+      "image_path": "assert_data/326/images/1760584962.321906_AYIJFMU8LJRWR8RO_2334753b-2bfa-4f96-91c0-2eef032538cb_step_3_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 72,
+      "validation_target": "当前页面是相册页面，页面标题为\"最近项目\"并且包含\"全部\"、\"视频\"、\"照片\"等tab",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "当前页面显示的是相册页面，页面标题为'最近项目'，并且包含'全部'、'视频'、'照片'等tab。",
+      "image_path": "assert_data/326/images/1760584277.482635_AYIJFMU8LJRWR8RO_6c05f203-9265-494d-9df2-2d43d8781104_step_6_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 73,
+      "validation_target": "断言展示【红包金额不可低于1快币】",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a red warning message at the top stating '红包金额不可低于1快币', which translates to 'Red envelope amount must not be less than 1 Fast Coin'. This matches the specified validation target.",
+      "image_path": "assert_data/326/images/1760551048.824731_708dcf31_ba0c6619-5b96-4d4a-9833-74b9dd3a1c36_step_20_4_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 74,
+      "validation_target": "断言展示【红包个数不超过群成员个数】且红包数量为3",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "红包个数为3，且当前群成员个数为1，满足红包个数不超过群成员个数的条件。",
+      "image_path": "assert_data/326/images/1760551048.824731_708dcf31_ba0c6619-5b96-4d4a-9833-74b9dd3a1c36_step_15_3_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 75,
+      "validation_target": "断言展示【改为均分红包】按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a button labeled \"改为均分红包\" which translates to \"Change to Equal Share Red Packet\". This matches the specified validation target.",
+      "image_path": "assert_data/326/images/1760551048.824731_708dcf31_ba0c6619-5b96-4d4a-9833-74b9dd3a1c36_step_11_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 76,
+      "validation_target": "展示【+】",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The '+' icon is visible in the bottom right corner of the input message bar, indicating that the '+' button is present and meets the specified validation target.",
+      "image_path": "assert_data/326/images/1760551048.824731_708dcf31_ba0c6619-5b96-4d4a-9833-74b9dd3a1c36_step_8_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 77,
+      "validation_target": "确认拉起确认弹窗",
+      "ground_truth": false,
+      "prediction": false,
+      "llm_reason": "当前屏幕没有显示任何弹窗确认界面，因此无法确认是否拉起确认弹窗。",
+      "image_path": "assert_data/326/images/1760549873.946711_708dcf31_51bbc5a0-ff94-4058-8b19-843211a513cc_step_19_4_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 78,
+      "validation_target": "断言【人气票1.5倍卡】下方展示【去打榜】按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在图中，人气票1.5倍卡下方确实展示了【去打榜】按钮。",
+      "image_path": "assert_data/326/images/1760549873.946711_708dcf31_51bbc5a0-ff94-4058-8b19-843211a513cc_step_14_3_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 79,
+      "validation_target": "展示【礼物特权x项】文案",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The mobile screenshot clearly displays the '礼物特权7项' (Gift Privileges 7 Items) section, which includes various gift privileges such as '榜值加成' (Rank Value Increase), '人气票4倍卡11张' (11 People's Choice 4x Cards), and '亲密值超级卡0张' (0 Friendship Value Super Card). This matches the validation target of displaying the gift privileges.",
+      "image_path": "assert_data/326/images/1760549873.946711_708dcf31_51bbc5a0-ff94-4058-8b19-843211a513cc_step_9_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 80,
+      "validation_target": "【道具售卖】后面的开关被蓝色填充",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "道具售卖后面的开关已经被蓝色填充，符合验证目标。",
+      "image_path": "assert_data/326/images/1760549567.631778_f5227529_768a5475-110f-4ada-b614-89f5732f2453_step_13_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 81,
+      "validation_target": "成功加载直播间且直播间左上角存在紫色的【v】按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在当前截图中，直播间左上角确实存在一个紫色的【v】按钮，符合验证目标。",
+      "image_path": "assert_data/326/images/1760549873.946711_708dcf31_51bbc5a0-ff94-4058-8b19-843211a513cc_step_5_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 82,
+      "validation_target": "页面有【赚钱】按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在当前屏幕中，可以看到【赚钱】按钮，位于屏幕中间下方的工具栏中，图标为一个带有红色圆点的圆圈，内有货币符号。",
+      "image_path": "assert_data/326/images/1760549567.631778_f5227529_768a5475-110f-4ada-b614-89f5732f2453_step_8_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 83,
+      "validation_target": "断言【人气票1.5倍卡】下方展示【去打榜】按钮",
+      "ground_truth": false,
+      "prediction": false,
+      "llm_reason": "在当前截图中，人气票1.5倍卡下方没有展示【去打榜】按钮，而是显示为【去使用】按钮。",
+      "image_path": "assert_data/326/images/1760548801.400446_708dcf31_28147b78-faf1-4dfd-be62-49f312a71454_step_19_3_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 84,
+      "validation_target": "展示【礼物特权x项】文案",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The mobile screenshot displays a section titled \"礼物特权7项\" which translates to \"Gift Privileges 7 Items\". This matches the validation target of showcasing the gift privileges text.",
+      "image_path": "assert_data/326/images/1760548801.400446_708dcf31_28147b78-faf1-4dfd-be62-49f312a71454_step_12_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 85,
+      "validation_target": "页面中存在【推荐弹幕玩法】文案且【推荐弹幕玩法】下存在 至少两个【立即开播】按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面中存在【推荐弹幕玩法】文案，且【推荐弹幕玩法】下存在四个【立即开播】按钮，满足至少两个【立即开播】按钮的条件。",
+      "image_path": "assert_data/326/images/1760549107.565984_f5227529_29576359-6384-4370-9832-9dbbfb346eac_step_6_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 86,
+      "validation_target": "成功加载直播间且直播间左上角存在紫色的【v】按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在当前截图中，直播间左上角确实存在一个紫色的【v】按钮，符合验证目标。",
+      "image_path": "assert_data/326/images/1760548801.400446_708dcf31_28147b78-faf1-4dfd-be62-49f312a71454_step_10_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 87,
+      "validation_target": "确认页面存在【互动玩法】按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在当前屏幕的底部导航栏中，【互动玩法】按钮清晰可见，符合验证目标。",
+      "image_path": "assert_data/326/images/1760548683.520927_d56f22f9_8161befa-ba0f-4bad-9d48-7d01b6ac5f68_step_9_3_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 88,
+      "validation_target": "上方有【弹幕】tab",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在截图的上方，可以看到【弹幕】tab，符合验证目标。",
+      "image_path": "assert_data/326/images/1760549107.565984_f5227529_29576359-6384-4370-9832-9dbbfb346eac_step_3_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 89,
+      "validation_target": "确认有【开始视频直播】按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a pink button labeled \"开始视频直播\" (Start Video Live) at the bottom center of the screen, which matches the specified validation target.",
+      "image_path": "assert_data/326/images/1760548683.520927_d56f22f9_8161befa-ba0f-4bad-9d48-7d01b6ac5f68_step_3_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 90,
+      "validation_target": "底部导航存在【直播】按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "底部导航栏中存在【直播】按钮，符合验证目标。",
+      "image_path": "assert_data/326/images/1760548683.520927_d56f22f9_8161befa-ba0f-4bad-9d48-7d01b6ac5f68_step_2_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 91,
+      "validation_target": "断言展示【+】",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The '+' icon is visible in the bottom right corner of the input message bar, indicating that the target condition has been met.",
+      "image_path": "assert_data/326/images/1760548213.259068_708dcf31_d927a468-ad77-46e0-b272-57ae05e5697f_step_8_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 92,
+      "validation_target": "页面中存在【推荐弹幕玩法】文案且【推荐弹幕玩法】下存在至少两个【立即开播】按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面中存在【推荐弹幕玩法】文案，且【推荐弹幕玩法】下存在四个【立即开播】按钮，分别对应兵临城下、叫我大圣、烟花大会和刀刀暴击。",
+      "image_path": "assert_data/326/images/1760547990.796259_f5227529_e93a8346-cd4f-491c-b965-46ad93dd48e0_step_10_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 93,
+      "validation_target": "确认存在【选择玩法开播】按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a red button labeled '选择玩法开播' (Choose Play Mode to Start) at the bottom of the screen, which matches the specified validation target.",
+      "image_path": "assert_data/326/images/1760548068.676057_d56f22f9_ba7c97df-35e9-46fc-ba3f-f78dd0de3bf0_step_4_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 94,
+      "validation_target": "上方有【弹幕】tab",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在截图的上方，可以看到【弹幕】tab，符合验证目标。",
+      "image_path": "assert_data/326/images/1760547990.796259_f5227529_e93a8346-cd4f-491c-b965-46ad93dd48e0_step_7_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 95,
+      "validation_target": "【选择本次售卖的游戏】弹窗被关闭",
+      "ground_truth": true,
+      "prediction": false,
+      "llm_reason": "当前屏幕显示的是一个直播界面，没有出现【选择本次售卖的游戏】弹窗。因此，无法验证弹窗是否被关闭。",
+      "image_path": "assert_data/326/images/1760546350.165236_708dcf31_f63f130c-8795-481f-b283-f10bbf8dceaf_step_37_6_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 96,
+      "validation_target": "确认直播间评论区展示【笑死】表情包评论",
+      "ground_truth": false,
+      "prediction": false,
+      "llm_reason": "当前直播间评论区并未展示【笑死】表情包评论，而是显示了其他评论内容。",
+      "image_path": "assert_data/326/images/1760547059.535361_d56f22f9_aee38a82-93a1-4ced-b43c-150361399079_step_17_3_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 97,
+      "validation_target": "页面存在【道具售卖】",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在当前屏幕的底部区域，有一个名为【道具售卖】的选项，其图标是一个购物袋，旁边的文字说明为'wegame'，这符合验证目标中提到的【道具售卖】存在。",
+      "image_path": "assert_data/326/images/1760546350.165236_708dcf31_f63f130c-8795-481f-b283-f10bbf8dceaf_step_34_5_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 98,
+      "validation_target": "确认展示\"粉丝团梗表情\"栏同时评论输入框上方【笑死】不展示\"解锁\"字样",
+      "ground_truth": true,
+      "prediction": false,
+      "llm_reason": "当前屏幕中，评论输入框上方的【笑死】表情栏中没有显示'解锁'字样。",
+      "image_path": "assert_data/326/images/1760547059.535361_d56f22f9_aee38a82-93a1-4ced-b43c-150361399079_step_13_2_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 99,
+      "validation_target": "断言展示【人气票2倍卡】的正下方【去打榜】按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在当前屏幕中，人气票2倍卡的正下方确实有一个蓝色的按钮，按钮上标有“去打榜”字样。",
+      "image_path": "assert_data/326/images/1760546516.854366_f5227529_165c7f12-6303-47e0-b485-0b076036305b_step_19_5_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 100,
+      "validation_target": "存在【正在直播】且",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a live streaming interface with the text \"正在直播 00:00:33\" indicating that a live stream is currently active.",
+      "image_path": "assert_data/326/images/1760546350.165236_708dcf31_f63f130c-8795-481f-b283-f10bbf8dceaf_step_28_4_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 101,
+      "validation_target": "确认页面拉起了确认弹窗",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a confirmation dialog box with the message '使用中的1.5倍卡将会失效，确定要切换到2倍卡吗？' and two buttons labeled '取消' and '确认'. This indicates that a confirmation dialog has been pulled up on the page.",
+      "image_path": "assert_data/326/images/1760546516.854366_f5227529_165c7f12-6303-47e0-b485-0b076036305b_step_16_4_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 102,
+      "validation_target": "断言【人气票1.5倍卡】下方展示【去打榜】按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在图中，人气票1.5倍卡下方确实展示了一个蓝色的按钮，按钮上标有“去打榜”字样。这符合断言要求。",
+      "image_path": "assert_data/326/images/1760546516.854366_f5227529_165c7f12-6303-47e0-b485-0b076036305b_step_12_3_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 103,
+      "validation_target": "确认进入直播间页面",
+      "ground_truth": true,
+      "prediction": false,
+      "llm_reason": "当前屏幕显示的是一个直播间的聊天界面，但没有显示直播间的内容，可能是直播间内容加载中或未加载。",
+      "image_path": "assert_data/326/images/1760547059.535361_d56f22f9_aee38a82-93a1-4ced-b43c-150361399079_step_5_1_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 104,
+      "validation_target": "页面展示【卖道具】的按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在当前屏幕中，可以看到【卖道具】按钮，位于屏幕底部功能区的右侧，图标为一个红色购物袋。",
+      "image_path": "assert_data/326/images/1760546350.165236_708dcf31_f63f130c-8795-481f-b283-f10bbf8dceaf_step_17_3_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 105,
+      "validation_target": "断言展示【礼物特权x项】文案",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot clearly displays the section labeled '礼物特权7项' (Gift Privileges 7 Items) with detailed descriptions of the privileges, such as '榜值加成' (Rank Value Increase), '人气票4倍卡11张' (11 People Cards with 4x Limit), and '亲密值超级卡0张' (0 Friendship Value Super Cards). This matches the validation target of displaying the gift privileges.",
+      "image_path": "assert_data/326/images/1760546516.854366_f5227529_165c7f12-6303-47e0-b485-0b076036305b_step_7_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 106,
+      "validation_target": "断言：左上角主播头像旁出现粉色心形图标（用于表示关注成功）",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "左上角主播头像旁确实出现了一个粉色心形图标，表示关注成功。",
+      "image_path": "assert_data/326/images/1760546122.320643_1A121FDF6000WE_b64e23e2-cc0c-4cdc-86c5-62550505d115_step_15_3_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 107,
+      "validation_target": "确认已回到直播间：页面展示直播间典型元素——顶部有主播头像/关注按钮与观众数/更多直播入口；中间可见直播画面；弹幕/聊天消息在画面下方滚动；底部有评论输入框（显示“说点什么...”占位）、礼物/点赞/送礼按钮等交互控件",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows the typical elements of a live streaming room: the top displays the broadcaster's avatar, the follow button, and the number of followers, along with an entry for more live streams. The middle section shows a live video feed. The bottom section includes a chat input box with the placeholder text '说点什么...' and buttons for sending gifts, liking, and sending gifts.",
+      "image_path": "assert_data/326/images/1760546405.501462_10AF3C018L001RU_e092887f-faf5-475d-b1f0-1592189750d3_step_11_3_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 108,
+      "validation_target": "断言成功加载直播间且直播间左上角存在紫色的【v】按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在当前截图中，直播间左上角确实存在一个紫色的【v】按钮，符合验证目标。",
+      "image_path": "assert_data/326/images/1760546516.854366_f5227529_165c7f12-6303-47e0-b485-0b076036305b_step_5_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 109,
+      "validation_target": "开关被蓝色填充",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The toggle switch for '道具售卖' (Item Sales) is filled with blue, indicating it is turned on.",
+      "image_path": "assert_data/326/images/1760546350.165236_708dcf31_f63f130c-8795-481f-b283-f10bbf8dceaf_step_12_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 110,
+      "validation_target": "确认已回到直播间：页面可见视频画面/主播头像或关注按钮、实时聊天弹幕、以及右下角的礼物/送礼/互动按钮等直播控件",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面显示了视频画面，主播头像（右上角的头像），实时聊天弹幕，以及右下角的礼物/送礼/互动按钮等直播控件。",
+      "image_path": "assert_data/326/images/1760546382.156117_10CF9C1SCM002CT_4b36edac-3d15-4c23-82b4-3c35f21dec57_step_8_4_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 111,
+      "validation_target": "页面有【赚钱】按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在当前屏幕的底部工具栏中，有一个带有货币符号的按钮，其标签为“赚钱”，符合验证目标。",
+      "image_path": "assert_data/326/images/1760546350.165236_708dcf31_f63f130c-8795-481f-b283-f10bbf8dceaf_step_9_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 112,
+      "validation_target": "等待10秒后，确认页面右下角显示一个小窗（播放直播画面/视频），且该小窗上方或右上角可见用于关闭的小写字母 \"x\" 按钮。",
+      "ground_truth": true,
+      "prediction": false,
+      "llm_reason": "当前页面右下角显示了一个小窗，但该小窗上方或右上角没有可见的小写字母 \"x\" 按钮。",
+      "image_path": "assert_data/326/images/1760546405.501462_10AF3C018L001RU_e092887f-faf5-475d-b1f0-1592189750d3_step_7_2_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 113,
+      "validation_target": "确认已进入快手搜索页面：页面顶部显示搜索框且页面包含文本“搜索发现”和“人气榜”，表明已进入新的搜索界面",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面顶部显示搜索框，页面包含文本“搜索发现”和“人气榜”，表明已进入新的搜索界面。",
+      "image_path": "assert_data/326/images/1760546382.156117_10CF9C1SCM002CT_4b36edac-3d15-4c23-82b4-3c35f21dec57_step_6_3_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 114,
+      "validation_target": "确认当前为快手App内页面，页面顶部可见搜索框（搜索bar），主体为双列feed卡片流（两列视频/卡片并列排列），页面有醒目的“开直播”按钮（粉色带摄像机图标，位于右下靠近中下方）",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a page from the Kuaishou app with a search bar at the top. The main content is a feed of two-column video/card layouts. There is a prominent pink '开直播' button with a camera icon located in the bottom right, near the center.",
+      "image_path": "assert_data/326/images/1760546382.156117_10CF9C1SCM002CT_4b36edac-3d15-4c23-82b4-3c35f21dec57_step_4_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 115,
+      "validation_target": "确认进入直播间页面（页面包含主播视频画面、聊天室弹幕/聊天输入框、礼物/送礼入口/礼物按钮、主播昵称/头像及关注按钮、右上角关闭/返回入口等直播间特有元素）",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a live streaming page with the following elements: a video feed of the host, a chat room with弹幕/聊天输入框 (chat input box), a gift/tribute section with a gift button, the host's nickname and profile picture with an attention button, and a close/return button in the top right corner. All these elements are indicative of a live streaming page.",
+      "image_path": "assert_data/326/images/1760546122.320643_1A121FDF6000WE_b64e23e2-cc0c-4cdc-86c5-62550505d115_step_9_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 116,
+      "validation_target": "断言左上角头像旁出现一个粉色心形图标（关注成功的视觉反馈）",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在左上角头像旁边确实有一个粉色心形图标，表示关注成功。",
+      "image_path": "assert_data/326/images/1760545495.110971_5e21c815_fbc6a836-f317-4d6c-aa7e-6a2b9ddc70cc_step_20_3_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 117,
+      "validation_target": "验证已成功进入直播间并且当前应用为快手App（原版）。断言条件：1) 页面可见直播间典型元素：主播信息栏（含主播头像/名称/粉丝数与粉丝团标识/粉丝数或“关注”按钮）、观看人数（例如“515”或类似数值）、视频播放区、聊天弹幕消息流、底部聊天输入框（占位“说点什么...”）与礼物/送礼按钮；2) 当前运行环境不是端外H5（页面无浏览器地址栏/微信标题栏/系统浏览器UI）且不是快手极速版（UI 风格与极速版明显不同）。若任一断言不成立，请返回具体不满足项与屏幕证据。",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面显示了主播信息栏（含主播头像/名称/粉丝数与粉丝团标识/粉丝数或“关注”按钮）、观看人数（例如“515”）、视频播放区、聊天弹幕消息流、底部聊天输入框（占位“说点什么...”）与礼物/送礼按钮。页面无浏览器地址栏、微信标题栏或系统浏览器UI，且UI风格与快手极速版不同，符合快手App（原版）的典型特征。",
+      "image_path": "assert_data/326/images/1760546405.501462_10AF3C018L001RU_e092887f-faf5-475d-b1f0-1592189750d3_step_3_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 118,
+      "validation_target": "确认已进入直播间：页面包含直播专用控件（主播头像/关注按钮/直播欢迎提示/下方输入框与礼物按钮）",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面包含主播头像（右上角的三个头像）、关注按钮（右上角的红色圆角矩形）、直播欢迎提示（底部的黄色文字）、下方输入框（底部的灰色矩形框）与礼物按钮（底部的红色礼物盒图标）等直播专用控件。",
+      "image_path": "assert_data/326/images/1760546382.156117_10CF9C1SCM002CT_4b36edac-3d15-4c23-82b4-3c35f21dec57_step_2_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 119,
+      "validation_target": "确认页面中出现搜索结果",
+      "ground_truth": true,
+      "prediction": false,
+      "llm_reason": "页面中没有显示搜索结果，只有直播和视频的分类选项，以及两个直播内容的缩略图。",
+      "image_path": "assert_data/326/images/1760546122.320643_1A121FDF6000WE_b64e23e2-cc0c-4cdc-86c5-62550505d115_step_5_1_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 120,
+      "validation_target": "确认回到了直播间：页面包含直播专属UI元素（左上角主播头像与关注按钮/关注红色按钮，页面中部有弹幕气泡/聊天消息，底部有输入框与礼物/打赏按钮）",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面左上角显示了主播头像和关注按钮/关注红色按钮，页面中部有弹幕气泡/聊天消息，底部有输入框与礼物/打赏按钮，符合直播间专属UI元素的描述。",
+      "image_path": "assert_data/326/images/1760545797.161858_10AF3C018L001RU_7f794a7d-0f70-49e8-a57b-07b879ffe915_step_8_3_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 121,
+      "validation_target": "确认回到直播间：页面显示直播视频区域与直播互动控件（可见视频画面/字幕、聊天弹幕列表、输入框、礼物/点赞等按钮、在线人数或主播信息）",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a live streaming video with visible subtitles, a chat弹幕列表, an input box for comments, and buttons for sending gifts and liking. The online user count and broadcaster information are also visible at the top of the screen.",
+      "image_path": "assert_data/326/images/1760545493.644717_10CF9C1SCM002CT_2a2e6307-f51c-438c-aac8-b014294ccd8c_step_11_4_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 122,
+      "validation_target": "展示【+】",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The '+' icon is visible in the bottom right corner of the screenshot, indicating that the target condition has been met.",
+      "image_path": "assert_data/326/images/1760545866.124209_f5227529_44712ead-8a92-493e-bf86-a2f1560950c4_step_7_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 123,
+      "validation_target": "确认页面右下角存在小窗播放直播画面，且该小窗右上角显示“x”关闭按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在当前屏幕的右下角，确实存在一个小窗播放画面，且该小窗右上角有一个红色的“x”关闭按钮。",
+      "image_path": "assert_data/326/images/1760545797.161858_10AF3C018L001RU_7f794a7d-0f70-49e8-a57b-07b879ffe915_step_6_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 124,
+      "validation_target": "断言已进入搜索界面：页面包含‘搜索发现’标题/搜索建议列表以及顶部搜索输入框/右上角‘搜索’按钮或输入框已获得焦点（显示光标或键盘）",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面顶部有一个搜索输入框，右侧有一个‘搜索’按钮，显示光标在搜索输入框中，表明输入框已获得焦点。页面中间部分有‘搜索发现’标题和搜索建议列表，符合断言条件。",
+      "image_path": "assert_data/326/images/1760545493.644717_10CF9C1SCM002CT_2a2e6307-f51c-438c-aac8-b014294ccd8c_step_9_3_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 125,
+      "validation_target": "页面中存在【推荐弹幕玩法】文案且【推荐弹幕玩法】下存在至少两个【立即开播】按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面中存在【推荐弹幕玩法】文案，且【推荐弹幕玩法】下存在四个【立即开播】按钮，分别对应兵临城下、叫我大圣、烟花大会和刀刀暴击。",
+      "image_path": "assert_data/326/images/1760545913.489427_708dcf31_a63298b1-5438-4387-91b3-b788bddc5659_step_5_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 126,
+      "validation_target": "确认页面右下角显示小窗播放直播画面，且该小窗上展示有用于关闭的小写\"x\"按钮",
+      "ground_truth": false,
+      "prediction": false,
+      "llm_reason": "页面右下角没有显示小窗播放直播画面，也没有展示用于关闭的小写\"x\"按钮。",
+      "image_path": "assert_data/326/images/1760545493.983561_1A121FDF6000WE_9da21ea1-b241-4696-8e59-af7fc7accedb_step_6_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 127,
+      "validation_target": "上方有【弹幕】tab",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在截图的上方，可以看到【弹幕】tab，符合验证目标。",
+      "image_path": "assert_data/326/images/1760545913.489427_708dcf31_a63298b1-5438-4387-91b3-b788bddc5659_step_3_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 128,
+      "validation_target": "确认已进入直播间：页面包含顶部主播信息与关注按钮、右侧竖列互动控件（点赞/分享/礼物等）、底部聊天输入区/弹幕与送礼按钮（且已等待至少5秒）",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面顶部显示了主播信息和关注按钮，右侧竖列有互动控件（点赞/分享/礼物等），底部有聊天输入区/弹幕与送礼按钮，且当前时间为00:32，表明已等待至少5秒。",
+      "image_path": "assert_data/326/images/1760545797.161858_10AF3C018L001RU_7f794a7d-0f70-49e8-a57b-07b879ffe915_step_3_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 129,
+      "validation_target": "确认已进入快手直播间页面：页面包含主播昵称/头像（左上）、实时弹幕/聊天消息（页面中下部滚动弹幕）、底部聊天输入框、礼物/送礼按钮（底部右侧）、页面右上角关闭(X)按钮。",
+      "ground_truth": true,
+      "prediction": false,
+      "llm_reason": "{\n    \"assertion\": true,\n    \"reason\": \"The screenshot shows the following elements that match the validation target: the主播昵称/头像 (A祁沫) is located in the top left corner, the 实时弹幕/聊天消息 (real-time chat messages) is present in the middle and lower part of the screen, the 底部聊天输入框 (bottom chat input box) is visible at the bottom, the 礼物/送礼按钮 (gift/give gift button) is located at the bottom right, and the 页面右上角关闭(X)按钮 (close button in the top",
+      "image_path": "assert_data/326/images/1760545495.110971_5e21c815_fbc6a836-f317-4d6c-aa7e-6a2b9ddc70cc_step_8_2_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 130,
+      "validation_target": "确认当前为快手 App（非极速版或端外 H5），且页面包含：顶部搜索 bar、主区域为双列 feed 卡片流（两列排列）、页面可见“开直播”按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a mobile app with a search bar at the top, a main area with a double-column feed card layout, and a visible \"开直播\" (Open Live) button at the bottom right. The app interface and design elements are consistent with the Kuaishou app, not the极速版 or 端外 H5 version.",
+      "image_path": "assert_data/326/images/1760545493.644717_10CF9C1SCM002CT_2a2e6307-f51c-438c-aac8-b014294ccd8c_step_6_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 131,
+      "validation_target": "确认页面显示搜索结果：页面至少包含一条带有“直播中”标签的结果卡片（例如顶部卡片左上角或右上角显示“直播中”）",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面顶部的两个卡片左上角均显示“直播中”，符合验证目标要求。",
+      "image_path": "assert_data/326/images/1760545495.110971_5e21c815_fbc6a836-f317-4d6c-aa7e-6a2b9ddc70cc_step_5_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 132,
+      "validation_target": "确认已进入指定直播间（页面包含主播视频大画面/直播画面、实时聊天弹幕/聊天消息、底部聊天输入框“说点什么...”、礼物/关注等直播互动控件）",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a live stream interface with a large video frame displaying a person, real-time chat messages with emojis and user names, a chat input box labeled \"说点什么...\", and interactive controls for gifts and following the streamer.",
+      "image_path": "assert_data/326/images/1760545493.983561_1A121FDF6000WE_9da21ea1-b241-4696-8e59-af7fc7accedb_step_3_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 133,
+      "validation_target": "确认已进入直播间：页面包含直播特有元素——主播信息（头像/昵称或直播间标题）、实时弹幕/聊天消息、底部评论输入框（占位符“说点什么...”）以及礼物/送礼/关注等直播控件（如右下角礼物按钮、礼物图标、观众数或右上返回/关闭按钮）",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面包含主播信息（头像/昵称或直播间标题）、实时弹幕/聊天消息、底部评论输入框（占位符“说点什么...”）以及礼物/送礼/关注等直播控件（如右下角礼物按钮、礼物图标、观众数或右上返回/关闭按钮）。",
+      "image_path": "assert_data/326/images/1760545499.354222_10AF3C018L001RU_75d41ef7-2bbd-4254-8aca-c0c7db027b54_step_3_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 134,
+      "validation_target": "确认已进入直播间：页面显示直播专属元素（主播头像与“关注”按钮，右上在线人数如“507”，屏幕中下方的聊天室弹幕/消息流水，底部发言输入框占位文字“说点什么...”，以及礼物/打赏入口图标）",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面显示了主播头像（左上角的圆角头像）、关注按钮（右上角的红色圆角矩形）、右上角显示的在线人数（507）、屏幕中下方的聊天室弹幕/消息流水、底部发言输入框占位文字“说点什么...”以及礼物/打赏入口图标（右下角的礼物盒图标），符合进入直播间的所有元素。",
+      "image_path": "assert_data/326/images/1760545493.644717_10CF9C1SCM002CT_2a2e6307-f51c-438c-aac8-b014294ccd8c_step_3_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 135,
+      "validation_target": "页面存在【互动玩法】按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在当前屏幕的底部导航栏中，有一个标签显示为【互动玩法】，并且带有红色圆角矩形标签，表明该按钮存在。",
+      "image_path": "assert_data/326/images/1760544365.835417_d56f22f9_922c8b8d-3783-4908-a296-ccf633fabca1_step_12_3_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 136,
+      "validation_target": "确认已回到直播间（页面包含视频画面、主播头像/昵称、以及底部评论输入框和礼物/点赞按钮）",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a live streaming interface with a video playing, the broadcaster's profile (TVB-o... with a verified badge and 4.4万 followers), and a comment section with user interactions. There are also buttons for sending gifts and liking the stream at the bottom, indicating that the user is in the live streaming room.",
+      "image_path": "assert_data/326/images/1760544363.871739_1A121FDF6000WE_061a66e4-0977-4e89-ac37-589847c03ec9_step_9_4_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 137,
+      "validation_target": "确认已进入直播间且页面右下角存在活动挂件（展开或收起）",
+      "ground_truth": false,
+      "prediction": true,
+      "llm_reason": "页面右下角存在活动挂件，且有展开或收起的按钮，表明用户已进入直播间。",
+      "image_path": "assert_data/326/images/1760544353.908363_5e21c815_8bb8b7ff-a51e-41c2-a883-86513dfc8537_step_8_2_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 138,
+      "validation_target": "确认已进入快手直播间：页面显示直播间常见元素（顶部有主播头像/昵称与粉色“关注”按钮、右上角关闭“X”按钮、页面显示观看人数、视频播放区、中部实时聊天弹幕、底部聊天输入框与礼物/送礼入口）且当前环境为快手原生App而非浏览器/微信H5",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面顶部显示了主播头像、昵称（TVB-o...）和粉色“关注”按钮，右上角有关闭“X”按钮，页面显示观看人数（464），视频播放区有主播的视频画面，中部有实时聊天弹幕，底部有聊天输入框和礼物/送礼入口，这些元素符合快手直播间常见的布局。同时，界面设计和布局风格符合快手原生App的特征，而非浏览器或微信H5的样式。",
+      "image_path": "assert_data/326/images/1760544595.379815_10AF3C018L001RU_8db2fd84-80f1-43d6-85b0-80c976c7a34e_step_5_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 139,
+      "validation_target": "确认已进入新的搜索界面：顶部搜索框被激活（显示输入文本或光标/键盘控件），页面展示搜索发现/搜索建议或热门榜单内容（如“搜索发现”“人气榜”）",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a search interface with a search bar at the top that is activated, displaying the text '玉米行情直播'. Below the search bar, there are sections labeled '搜索发现' and '人气榜', which display search suggestions and a popularity ranking list, respectively. This confirms that the user is in a new search interface with the search bar activated and relevant content displayed.",
+      "image_path": "assert_data/326/images/1760544363.871739_1A121FDF6000WE_061a66e4-0977-4e89-ac37-589847c03ec9_step_7_3_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 140,
+      "validation_target": "确认当前已进入快手直播间页面：屏幕以主播视频画面为主，顶部显示主播昵称与“关注”按钮、观众数或头像列表，右上角有关闭“X”按钮，底部有聊天输入框、礼物/送礼入口和相关互动控件（如送礼按钮/粉丝徽章/互动消息）",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a live streaming interface with the following elements: the top displays the broadcaster's nickname '蝴蝶HD' and a '关注' (Follow) button, along with viewer count or profile icons. The right top corner has a close 'X' button. The bottom features a chat input box, a gift/tribute button, and other interactive controls such as a send gift button and fan badge. The main content is a video of the broadcaster, which aligns with the validation target.",
+      "image_path": "assert_data/326/images/1760544308.318375_10CF9C1SCM002CT_1127790f-d82f-42b7-936b-69094b512595_step_9_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 141,
+      "validation_target": "确认有【开始视频直播】按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a red button labeled \"开始视频直播\" (Start Video Live) at the bottom center of the screen, which matches the specified validation target.",
+      "image_path": "assert_data/326/images/1760544365.835417_d56f22f9_922c8b8d-3783-4908-a296-ccf633fabca1_step_3_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 142,
+      "validation_target": "确认当前页面为快手App内侧栏/发现页，页面包含：1) 顶部可见的搜索栏（搜索框及右侧‘搜索’文案）；2) 主体为双列feed流（两列网格状直播卡片）；3) 页面右下方可见粉色的‘开直播’按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a search bar at the top with a search icon and the word '搜索' (search). The main content is a two-column feed of live streaming cards. At the bottom right, there is a pink '开直播' (start live streaming) button. These elements match the specified validation target.",
+      "image_path": "assert_data/326/images/1760544363.871739_1A121FDF6000WE_061a66e4-0977-4e89-ac37-589847c03ec9_step_5_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 143,
+      "validation_target": "确认页面包含搜索结果（页面展示多张带“直播”或“直播中”标签的结果卡片）",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面展示了多张带“直播”或“直播中”标签的结果卡片，符合验证目标。",
+      "image_path": "assert_data/326/images/1760544353.908363_5e21c815_8bb8b7ff-a51e-41c2-a883-86513dfc8537_step_5_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 144,
+      "validation_target": "底部导航存在【直播】按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "底部导航栏中存在一个红色标签的【直播】按钮，符合验证目标。",
+      "image_path": "assert_data/326/images/1760544365.835417_d56f22f9_922c8b8d-3783-4908-a296-ccf633fabca1_step_2_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 145,
+      "validation_target": "页面中出现搜索结果（可见带“直播中”标签的卡片）",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面中有四张带“直播中”标签的卡片，分别对应不同的直播内容。",
+      "image_path": "assert_data/326/images/1760544308.318375_10CF9C1SCM002CT_1127790f-d82f-42b7-936b-69094b512595_step_6_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 146,
+      "validation_target": "确认已进入快手直播间：页面可见大面积主播视频画面、顶部有主播信息/关注按钮及观众数、右侧有竖向互动控件（礼物/点赞/分享等）、底部有聊天弹幕列表与输入框",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面顶部显示了主播信息和关注按钮，观众数为4.4万，右侧有竖向互动控件（礼物/点赞/分享等），底部有聊天弹幕列表与输入框，且有大面积的主播视频画面。",
+      "image_path": "assert_data/326/images/1760544363.871739_1A121FDF6000WE_061a66e4-0977-4e89-ac37-589847c03ec9_step_3_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 147,
+      "validation_target": "断言左上角头像旁出现粉色心形图标",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在左上角头像旁确实出现了一个粉色心形图标，旁边显示有13.2万的爱心数量。",
+      "image_path": "assert_data/326/images/1760543786.510288_10AF3C018L001RU_1688608b-ef0b-47f8-9f57-43ef6224fb33_step_14_3_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 148,
+      "validation_target": "确认当前页面为快手直播间：页面显示主播大画面、左上角主播信息/关注按钮、页面中下部有实时弹幕/聊天消息、底部有评论输入框及礼物/心形/关注等直播互动控件",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a live streaming interface with a large image of the host in the center, the host's information and follow button in the top left corner, real-time chat messages in the middle and lower part of the screen, and a comment input box and gift/heart/follow interaction controls at the bottom. These elements match the specified validation target for a Kuaishou live stream.",
+      "image_path": "assert_data/326/images/1760543786.510288_10AF3C018L001RU_1688608b-ef0b-47f8-9f57-43ef6224fb33_step_10_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 149,
+      "validation_target": "确认已回到直播间页面：页面包含直播视频区域、聊天/弹幕区域、底部发送消息输入框/礼物入口及右上角关闭（X）或更多直播等直播间常见控件，且当前应用为快手",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a live streaming video, a chat/弹幕 area, a bottom message input box/gift entrance, and a close (X) or more live streams button in the top right corner, which are common controls in a live streaming room. The application is identified as快手 (Kuaishou), which matches the validation target.",
+      "image_path": "assert_data/326/images/1760543786.550275_1A121FDF6000WE_14f68afc-4353-487e-becb-041c33f8d6b3_step_8_4_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 150,
+      "validation_target": "确认已回到快手直播间：页面包含大画面直播视频（上方）、主播头像/昵称与关注按钮、观众人数/在线人数显示、实时弹幕/聊天输入框、礼物/点赞/送礼入口等直播房间特有元素",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a large video stream at the top, which is a typical element of a live stream. There is also a visible user profile with a nickname and a follow button, indicating the user is in a live room. The viewer count (445) is displayed, and there are multiple chat messages and emojis indicating real-time interaction. Additionally, there are icons for sending gifts and other typical live stream features.",
+      "image_path": "assert_data/326/images/1760543786.808717_5e21c815_0dff162c-9725-45e5-8e17-b591a4adafa4_step_9_3_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 151,
+      "validation_target": "已进入直播间且页面右下角有活动挂件（挂件可能为展开状态底部横向显示活动名称或收起状态竖向显示活动名称）",
+      "ground_truth": false,
+      "prediction": false,
+      "llm_reason": "当前页面显示的是直播间的预览界面，但并未显示已进入直播间的状态。页面右下角的活动挂件显示为收起状态，未显示活动名称。",
+      "image_path": "assert_data/326/images/1760543786.282284_10CF9C1SCM002CT_a2b360a6-1f56-41b6-9d41-ac92af37db00_step_7_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 152,
+      "validation_target": "确认已进入新的搜索界面：页面顶部显示圆角搜索框并获得焦点（光标闪烁或键盘弹出），页面包含搜索相关内容如“搜索发现/热搜/人气榜/搜索建议”等元素",
+      "ground_truth": true,
+      "prediction": false,
+      "llm_reason": "虽然页面顶部显示了一个圆角搜索框并获得焦点（光标闪烁），但键盘并未弹出。此外，页面包含搜索相关内容如“搜索发现/热搜/人气榜/搜索建议”等元素，但这些元素并未显示在当前屏幕的搜索界面中。",
+      "image_path": "assert_data/326/images/1760543786.550275_1A121FDF6000WE_14f68afc-4353-487e-becb-041c33f8d6b3_step_6_3_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 153,
+      "validation_target": "确认存在【选择玩法开播】按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a red button labeled '选择玩法开播' (Choose Play Mode to Start) at the bottom of the screen, which matches the specified validation target.",
+      "image_path": "assert_data/326/images/1760543834.972691_d56f22f9_c354af1f-821c-41c0-902a-f3a1f51f3e00_step_5_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 154,
+      "validation_target": "确认页面中出现与“直播”相关的搜索结果（如含“直播中”标签的卡片或直播封面）",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面中有多张包含“直播中”标签的卡片，这些卡片显示了正在直播的内容，符合验证目标中提到的与“直播”相关的搜索结果。",
+      "image_path": "assert_data/326/images/1760543786.510288_10AF3C018L001RU_1688608b-ef0b-47f8-9f57-43ef6224fb33_step_7_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 155,
+      "validation_target": "确认页面右下角有小窗展示直播画面并且上面展示了\\",
+      "ground_truth": true,
+      "prediction": false,
+      "llm_reason": "页面右下角的小窗展示的是一个静态图片，而不是直播画面。",
+      "image_path": "assert_data/326/images/1760543786.808717_5e21c815_0dff162c-9725-45e5-8e17-b591a4adafa4_step_6_2_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 156,
+      "validation_target": "确认当前页面包含搜索结果：显示与“直播”相关的结果（页面上可见多个带“直播中”标签或包含“直播”字样的条目/卡片）",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "当前页面显示了多个带“直播中”标签或包含“直播”字样的条目/卡片，符合验证目标中提到的显示与“直播”相关的结果。",
+      "image_path": "assert_data/326/images/1760543786.282284_10CF9C1SCM002CT_a2b360a6-1f56-41b6-9d41-ac92af37db00_step_4_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 157,
+      "validation_target": "页面包含顶部搜索bar（带放大镜或输入框）、主体为双列feed网格（两列直播卡片/缩略图）、并且页面上有“开直播”按钮或明显的开播入口（通常为悬浮的粉色/红色圆形开播按钮或带摄像机图标的按钮）",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面顶部包含一个搜索栏，主体为双列feed网格，每列包含多个直播卡片/缩略图。页面底部有一个粉色的圆形按钮，带有摄像机图标，表示开直播功能。",
+      "image_path": "assert_data/326/images/1760543786.550275_1A121FDF6000WE_14f68afc-4353-487e-becb-041c33f8d6b3_step_4_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 158,
+      "validation_target": "底部导航存在【直播】按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "底部导航栏中存在一个红色标签的【直播】按钮，符合验证目标。",
+      "image_path": "assert_data/326/images/1760543834.972691_d56f22f9_c354af1f-821c-41c0-902a-f3a1f51f3e00_step_3_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 159,
+      "validation_target": "确认已进入指定直播间：页面显示实时视频画面、左上/右上有主播信息（头像/关注/在线人数）、页面中下部有聊天弹幕和聊天输入框/礼物按钮等直播间特征元素。",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面显示实时视频画面，左上角有主播信息（头像、关注、在线人数），页面中下部有聊天弹幕和聊天输入框、礼物按钮等直播间特征元素。",
+      "image_path": "assert_data/326/images/1760543786.550275_1A121FDF6000WE_14f68afc-4353-487e-becb-041c33f8d6b3_step_2_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 160,
+      "validation_target": "确认已进入快手直播间：页面包含直播视频画面、右上角观众数/关闭按钮、顶部的“关注”按钮以及底部聊天弹幕与输入框等直播专属元素",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面包含直播视频画面、右上角观众数/关闭按钮、顶部的“关注”按钮以及底部聊天弹幕与输入框等直播专属元素，符合快手直播间页面的特征。",
+      "image_path": "assert_data/326/images/1760543786.808717_5e21c815_0dff162c-9725-45e5-8e17-b591a4adafa4_step_2_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 161,
+      "validation_target": "确认直播间评论区展示【笑死】表情包评论",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在当前截图中，评论区确实展示了包含【笑死】表情包的评论。",
+      "image_path": "assert_data/326/images/1760542767.052222_d56f22f9_0a1e4874-5ab3-48fc-85eb-7a680c7a9eae_step_17_3_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 162,
+      "validation_target": "确认展示\"粉丝团梗表情\"栏同时评论输入框上方【笑死】不展示\"解锁\"字样",
+      "ground_truth": true,
+      "prediction": false,
+      "llm_reason": "当前屏幕中，评论输入框上方的【笑死】表情栏中没有显示'解锁'字样。",
+      "image_path": "assert_data/326/images/1760542767.052222_d56f22f9_0a1e4874-5ab3-48fc-85eb-7a680c7a9eae_step_12_2_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 163,
+      "validation_target": "【城市巅峰赛】活动卡片会变成收起态",
+      "ground_truth": false,
+      "prediction": false,
+      "llm_reason": "当前屏幕中【城市巅峰赛】活动卡片处于展开态，未变成收起态。",
+      "image_path": "assert_data/326/images/1760542902.8966_708dcf31_76934262-5f92-4307-a65f-d7d3d3ea7bfb_step_11_3_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 164,
+      "validation_target": "确认进入了直播间且页面右下角有【城市巅峰赛】的活动卡片",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面右下角有【城市巅峰赛】的活动卡片，且显示了当前直播间的状态，确认进入了直播间。",
+      "image_path": "assert_data/326/images/1760542902.8966_708dcf31_76934262-5f92-4307-a65f-d7d3d3ea7bfb_step_8_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 165,
+      "validation_target": "页面中出现\"直播\"的搜索结果",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面中出现了多个直播相关的搜索结果，包括直播中状态的主播和直播卖货的主播。",
+      "image_path": "assert_data/326/images/1760542902.8966_708dcf31_76934262-5f92-4307-a65f-d7d3d3ea7bfb_step_5_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 166,
+      "validation_target": "确认进入直播间页面",
+      "ground_truth": true,
+      "prediction": false,
+      "llm_reason": "当前屏幕显示的是一个直播间的聊天界面，但没有显示直播间的内容，可能是直播间内容加载中或未加载。",
+      "image_path": "assert_data/326/images/1760542767.052222_d56f22f9_0a1e4874-5ab3-48fc-85eb-7a680c7a9eae_step_5_1_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 167,
+      "validation_target": "验证当前页面包含：1) 顶部可见搜索栏（带放大镜图标和占位文本）；2) 页面主体为双列 feed 卡片布局；3) 页面右下角或可见位置有“开直播”按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "当前页面顶部确实包含一个搜索栏，带有放大镜图标和占位文本“手机传奇直播”。页面主体为双列feed卡片布局，每列包含多个直播卡片。页面右下角有一个红色的“开直播”按钮。这些都符合验证目标的要求。",
+      "image_path": "assert_data/326/images/1760542576.798789_10CF9C1SCM002CT_b8c082e2-028c-4462-80c2-79a294ed21e2_step_5_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 168,
+      "validation_target": "确认已进入快手直播间，且页面右下角（评论区右侧）存在展开态的活动卡片，卡片底部以横向文字显示活动名称（例如页面中可见“守护公主”“刺客出击”类型的展开卡片）",
+      "ground_truth": false,
+      "prediction": true,
+      "llm_reason": "页面右下角的评论区右侧存在展开态的活动卡片，卡片底部以横向文字显示活动名称，分别为“守护公主”和“刺客出击”。",
+      "image_path": "assert_data/326/images/1760542436.136184_1A121FDF6000WE_3ceb7407-bcc7-40f5-983c-9104b51c7e21_step_8_2_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 169,
+      "validation_target": "等待5秒后，断言左上角头像旁出现一个粉色心形图标",
+      "ground_truth": true,
+      "prediction": false,
+      "llm_reason": "当前屏幕左上角头像旁没有出现粉色心形图标。",
+      "image_path": "assert_data/326/images/1760541853.144672_10AF3C018L001RU_d21bead9-55ed-41d7-8cc9-28ca771c9274_step_14_3_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 170,
+      "validation_target": "确认已进入快手直播间：页面显示主播视频画面，界面有直播专属控件（右上观众数/关注按钮、右侧或底部互动栏、底部聊天输入框与送礼/礼物按钮）",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面显示主播视频画面，界面右上角有观众数/关注按钮，右侧有互动栏，底部有聊天输入框与送礼/礼物按钮。",
+      "image_path": "assert_data/326/images/1760542576.798789_10CF9C1SCM002CT_b8c082e2-028c-4462-80c2-79a294ed21e2_step_3_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 171,
+      "validation_target": "页面包含与“直播”相关的搜索结果（例如可见带有“直播中”标签的结果项）",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面中显示了两个直播相关的直播结果，第一个是“R&M★Galaxy少女”的直播，第二个是“欣宝儿”的直播。这两个结果都带有“直播中”的标签，符合验证目标。",
+      "image_path": "assert_data/326/images/1760542436.136184_1A121FDF6000WE_3ceb7407-bcc7-40f5-983c-9104b51c7e21_step_5_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 172,
+      "validation_target": "确认已进入直播间页面：页面包含大画面直播视频（或双人PK分屏）、顶部显示PK计时/得分或观众头像/房间名等直播信息、页面中下方有聊天消息列表和消息输入框、页面有礼物/送礼入口或礼物贴纸按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a live streaming page with a large video feed (or a split-screen PK), top display of PK timer/score or viewer avatars/room name, chat message list and input box at the bottom, and a gift/tribute button or gift sticker button.",
+      "image_path": "assert_data/326/images/1760542155.860392_5e21c815_f2cf9f49-286d-4d7c-955d-9154ab192e68_step_8_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 173,
+      "validation_target": "右侧活动卡片处于收起态（仍位于评论区右侧，竖向显示活动名称）",
+      "ground_truth": false,
+      "prediction": false,
+      "llm_reason": "右侧活动卡片处于展开态，显示了活动名称和图标，而不是收起态。",
+      "image_path": "assert_data/326/images/1760541852.897843_10CF9C1SCM002CT_2e7f5be4-297e-46e7-a764-fc4ca6b388a8_step_9_3_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 174,
+      "validation_target": "页面包含搜索结果（至少一个带有“直播中”标签或可识别的直播卡片/缩略图，且顶部搜索框显示“直播”）",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面顶部搜索框显示“直播”，并且页面中有多个带有“直播中”标签的直播卡片/缩略图，满足验证目标条件。",
+      "image_path": "assert_data/326/images/1760542155.860392_5e21c815_f2cf9f49-286d-4d7c-955d-9154ab192e68_step_5_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 175,
+      "validation_target": "确认已进入直播间页面：页面显示主播画面、顶部有主播名称与心/粉丝数显示、页面底部有聊天输入框（占位文案如“说点什么...”）以及礼物/打赏入口按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a live streaming page with the following elements: the host's face in the center, the host's name and heart/follower count at the top, a chat input box at the bottom with placeholder text '说点什么...', and gift/tribute buttons at the bottom right.",
+      "image_path": "assert_data/326/images/1760541853.144672_10AF3C018L001RU_d21bead9-55ed-41d7-8cc9-28ca771c9274_step_8_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 176,
+      "validation_target": "确认页面右下角已出现小窗播放直播画面，且该小窗上可见“x”关闭按钮（小窗位于屏幕右下角，包含直播画面内容，并在小窗顶部或右上角显示“x”图标）",
+      "ground_truth": false,
+      "prediction": false,
+      "llm_reason": "页面右下角没有出现小窗播放直播画面，也没有可见的“x”关闭按钮。",
+      "image_path": "assert_data/326/images/1760541968.452829_1A121FDF6000WE_ccb533a4-350a-4897-8096-4152541a9600_step_5_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 177,
+      "validation_target": "确认已进入直播间（存在直播视频画面、主播信息和评论区），等待5秒后页面右下角显示展开态的活动卡片，活动卡片位于评论区右侧且卡片底部横向显示活动名称。",
+      "ground_truth": true,
+      "prediction": false,
+      "llm_reason": "当前页面显示的是直播间的主播信息和互动区域，但右下角的活动卡片并未显示展开态，且活动卡片未位于评论区右侧。",
+      "image_path": "assert_data/326/images/1760541852.897843_10CF9C1SCM002CT_2e7f5be4-297e-46e7-a764-fc4ca6b388a8_step_6_2_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 178,
+      "validation_target": "确认页面中出现搜索结果：页面显示多个搜索结果卡片/缩略图，且存在标记为“直播中”的标签（说明为直播相关结果）",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面中显示了多个搜索结果卡片/缩略图，每个卡片上都有一个标记为“直播中”的标签，说明这些结果与直播相关。",
+      "image_path": "assert_data/326/images/1760541853.144672_10AF3C018L001RU_d21bead9-55ed-41d7-8cc9-28ca771c9274_step_5_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 179,
+      "validation_target": "确认当前处于快手App界面，且页面包含：1) 顶部或显著位置的搜索 bar，2) 页面主体为双列 feed（网格/双列短视频流），3) 页面能看到“开直播”按钮（或类似开始直播的明显操作入口）",
+      "ground_truth": false,
+      "prediction": false,
+      "llm_reason": "当前屏幕显示的是快手App的直播页面，但并未包含显著位置的搜索bar，页面主体为单列直播内容流，且未看到“开直播”按钮或类似开始直播的明显操作入口。",
+      "image_path": "assert_data/326/images/1760541852.813757_5e21c815_5dc9a021-12c0-4492-9879-2704b70df232_step_4_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 180,
+      "validation_target": "确认页面中出现与“直播”相关的搜索结果（页面可见多个结果卡片，且至少有带“直播中”标签的卡片）",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面中出现了多个与“直播”相关的搜索结果卡片，且每个卡片上都有“直播中”的标签，符合验证目标。",
+      "image_path": "assert_data/326/images/1760541852.897843_10CF9C1SCM002CT_2e7f5be4-297e-46e7-a764-fc4ca6b388a8_step_4_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 181,
+      "validation_target": "页面中出现搜索结果",
+      "ground_truth": true,
+      "prediction": false,
+      "llm_reason": "页面中没有显示搜索结果，只有直播内容展示。",
+      "image_path": "assert_data/326/images/1760541874.251427_708dcf31_9b574f33-50ea-4909-8775-14518c104d89_step_4_1_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 182,
+      "validation_target": "确认已进入直播间：页面显示直播专属UI，包括主播视频画面（中间大画面）、聊天消息/弹幕区（底部）、礼物/互动按钮或礼物盒、关注/观众数等元素，以证明已进入直播间",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面显示了主播视频画面（中间大画面）、聊天消息/弹幕区（底部）、礼物/互动按钮（右下角的礼物盒）、关注/观众数（右上角的用户头像和关注按钮）等元素，符合进入直播间的标准UI布局。",
+      "image_path": "assert_data/326/images/1760541968.452829_1A121FDF6000WE_ccb533a4-350a-4897-8096-4152541a9600_step_2_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 183,
+      "validation_target": "等待5秒后确认已进入快手直播间：页面应为快手App直播间界面（非端外H5），包含实时视频画面、顶部主播信息/观众数（如406）、关注按钮、聊天弹幕/输入框及礼物/打赏入口等直播专属控件。若出现浏览器地址栏或微信界面则判定为端外打开并视为失败。",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a live streaming interface from the Kuaishou app, which includes a real-time video stream, top主播信息/观众数 (406), a follow button, chat弹幕/输入框, and gift/tribute entry points. There is no browser address bar or WeChat interface visible, indicating that the app is open in the correct context.",
+      "image_path": "assert_data/326/images/1760541852.813757_5e21c815_5dc9a021-12c0-4492-9879-2704b70df232_step_2_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 184,
+      "validation_target": "页面包含【直播榜】tab",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The mobile screenshot shows a tab labeled 【直播榜】 (Live Ranking) among other tabs such as 【快手热榜】 (Kuaishou Hot List), 【购物榜】 (Shopping Ranking), and 【品牌榜】 (Brand Ranking). This confirms that the page contains the 【直播榜】 tab as specified in the validation target.",
+      "image_path": "assert_data/326/images/1760541624.500721_d56f22f9_f0cce67d-decd-4b00-907f-7d00fd8de835_step_4_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 185,
+      "validation_target": "确认页面右下角显示小窗播放直播画面，并且小窗上有“x”关闭按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面右下角确实显示了一个小窗，播放着直播画面，并且小窗上有“x”关闭按钮。",
+      "image_path": "assert_data/326/images/1760541505.864372_5e21c815_7a17146d-c578-4fe9-867f-ab7daf1d8d72_step_5_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 186,
+      "validation_target": "右上角有搜索按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在右上角可以看到一个放大镜图标，表示搜索按钮。",
+      "image_path": "assert_data/326/images/1760541624.500721_d56f22f9_f0cce67d-decd-4b00-907f-7d00fd8de835_step_2_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 187,
+      "validation_target": "确认页面右侧评论区是否存在活动卡片并显示收起按钮（即页面含有位于评论区右侧的活动卡片且卡片上有可点击的收起/折叠图标）",
+      "ground_truth": false,
+      "prediction": false,
+      "llm_reason": "The current screenshot does not show a comments section or any activity cards with a collapse/fold button on the right side. The screenshot displays a post that has ended, with options to view the live stream replay or discover more live streams, but no comments or activity cards are visible.",
+      "image_path": "assert_data/326/images/1760541004.359255_10CF9C1SCM002CT_f0d0ab1d-de65-479d-baed-9adca83fe7f3_step_11_3_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 188,
+      "validation_target": "断言：点击底部收起态活动卡片后，活动卡片已从收起态展开，页面上出现活动详情面板——包含活动标题/更详细的文案、扩展的倒计时信息及至少一个操作按钮（例如“立即响应”或“查看详情”）",
+      "ground_truth": true,
+      "prediction": false,
+      "llm_reason": "当前屏幕显示的是活动卡片收起态，底部的活动卡片并未展开，因此无法验证活动详情面板是否已出现。",
+      "image_path": "assert_data/326/images/1760540643.602103_10AF3C018L001RU_832feae2-810a-4ade-9f1d-ef374f6d105d_step_16_4_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 189,
+      "validation_target": "确认已进入快手直播间：页面包含主播信息与关注按钮（如左上角主播名与“关注”按钮）、聊天消息区、底部聊天输入框（占位“说点什么...”）或礼物/打赏入口",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面左上角显示了主播名“TVB-o...”和关注按钮，中间部分有聊天消息区，底部有聊天输入框（占位“说点什么...”），右下角有礼物/打赏入口。这些元素符合进入快手直播间的标准。",
+      "image_path": "assert_data/326/images/1760541505.864372_5e21c815_7a17146d-c578-4fe9-867f-ab7daf1d8d72_step_2_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 190,
+      "validation_target": "确认已进入快手直播间，且页面右下角存在展开态的活动卡片（位于评论区右侧，卡片底部显示活动屏/按钮，上部显示活动信息）",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面右下角存在展开态的活动卡片，卡片底部显示活动屏/按钮（如“点我抢红包”），上部显示活动信息（如“做任务拿流量”）。这符合验证目标中提到的条件。",
+      "image_path": "assert_data/326/images/1760541004.359255_10CF9C1SCM002CT_f0d0ab1d-de65-479d-baed-9adca83fe7f3_step_9_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 191,
+      "validation_target": "验证右侧活动卡片已处于收起态：位于评论区右侧，卡片变窄为竖条，仅显示活动图标、活动名称和展开图标（两个反向的箭头）",
+      "ground_truth": true,
+      "prediction": false,
+      "llm_reason": "右侧活动卡片并未处于收起态。当前卡片显示为宽条，包含了活动名称、图标和展开图标，不符合收起态的描述。",
+      "image_path": "assert_data/326/images/1760540643.602103_10AF3C018L001RU_832feae2-810a-4ade-9f1d-ef374f6d105d_step_13_3_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 192,
+      "validation_target": "断言左上角的关注按钮变为粉色心形图标",
+      "ground_truth": true,
+      "prediction": false,
+      "llm_reason": "左上角的关注按钮当前显示为粉色心形图标，符合断言条件。",
+      "image_path": "assert_data/326/images/1760540518.244249_5e21c815_c304ed08-5833-43d4-aca8-68393575c467_step_14_3_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 193,
+      "validation_target": "页面至少出现一个带“直播中”标签的搜索结果卡片",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面中有多个带“直播中”标签的搜索结果卡片，符合验证目标。",
+      "image_path": "assert_data/326/images/1760541004.359255_10CF9C1SCM002CT_f0d0ab1d-de65-479d-baed-9adca83fe7f3_step_6_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 194,
+      "validation_target": "已进入快手直播间，且页面右下角存在展开态的活动卡片：位于评论区右侧，底部显示活动屏（含倒计时‘02:58’、进度条和‘点我抢红包’按钮/红包金额进度），上部显示活动信息（如活动标题/徽章/提示文案）",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面右下角存在展开态的活动卡片，位于评论区右侧。活动卡片上部显示了活动信息，如活动标题（做任务拿流量）、徽章（如火箭图标），以及提示文案（红包还需159.9）。活动卡片底部显示了倒计时‘02:58’、进度条和‘点我抢红包’按钮/红包金额进度。",
+      "image_path": "assert_data/326/images/1760540643.602103_10AF3C018L001RU_832feae2-810a-4ade-9f1d-ef374f6d105d_step_10_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 195,
+      "validation_target": "确认页面显示与“直播”相关的搜索结果：页面包含多个带“直播中”标签的直播缩略图/条目，且顶部显示搜索关键词“直播”与结果分类（如‘综合/直播/视频’）",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面顶部显示搜索关键词“直播”，页面中部显示多个带“直播中”标签的直播缩略图/条目，且顶部有结果分类标签如‘综合/直播/视频’，符合验证目标。",
+      "image_path": "assert_data/326/images/1760540643.602103_10AF3C018L001RU_832feae2-810a-4ade-9f1d-ef374f6d105d_step_7_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 196,
+      "validation_target": "确认当前处于快手直播间页面：页面同时包含（1）顶部主播信息（主播名或头像），（2）实时在线/心数/观众数显示，（3）底部聊天输入框占位文本“说点什么...”，以及（4）存在送礼/互动按钮（例如“立即响应 666快币”或礼物/红包入口）",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows the following elements: the top section contains the broadcaster's information (name and head icon), the real-time online/heart number/viewer count is displayed, the bottom section has a chat input box with the placeholder text '说点什么...', and there is a gift/interaction button labeled '立即响应 666快币'. All these elements match the specified validation target.",
+      "image_path": "assert_data/326/images/1760540518.244249_5e21c815_c304ed08-5833-43d4-aca8-68393575c467_step_6_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 197,
+      "validation_target": "页面存在【互动玩法】按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在当前屏幕的底部导航栏中，【互动玩法】按钮清晰可见，符合验证目标。",
+      "image_path": "assert_data/326/images/1760540222.056252_d56f22f9_e533a93a-73e5-424a-9754-41b3f955fea8_step_13_3_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 198,
+      "validation_target": "确认已回到直播间（页面展示直播专属元素，如聊天室消息流、礼物/打赏按钮、主播头像与关注按钮/直播间提示文案）",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a live streaming interface with elements such as chat messages, gift/giveaway buttons, the broadcaster's avatar, and a follow button. These elements are indicative of a live streaming environment.",
+      "image_path": "assert_data/326/images/1760540488.242563_10CF9C1SCM002CT_d12ae52b-ea86-450e-95f7-3767566a5965_step_7_3_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 199,
+      "validation_target": "确认页面右下角存在一个小窗（悬浮窗口），小窗正在展示直播画面（含画面内容/播放帧），且小窗右上角可见用于关闭的小写字母或图形“x”按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在当前屏幕的右下角确实存在一个小窗（悬浮窗口），小窗正在展示一些建筑物的画面，且小窗右上角有一个用于关闭的小写字母或图形“x”按钮。",
+      "image_path": "assert_data/326/images/1760540488.242563_10CF9C1SCM002CT_d12ae52b-ea86-450e-95f7-3767566a5965_step_5_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 200,
+      "validation_target": "页面包含与“直播”相关的搜索结果（例如至少一个带“直播中”标签的卡片/列表项）",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面中包含多个带有“直播中”标签的卡片，例如左上角的卡片和右上角的卡片，均显示“直播中”状态，符合页面包含与“直播”相关的搜索结果的验证目标。",
+      "image_path": "assert_data/326/images/1760540518.244249_5e21c815_c304ed08-5833-43d4-aca8-68393575c467_step_3_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 201,
+      "validation_target": "确认有【开始视频直播】按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a pink button labeled \"开始视频直播\" (Start Video Live) at the bottom center of the screen, which matches the specified validation target.",
+      "image_path": "assert_data/326/images/1760540222.056252_d56f22f9_e533a93a-73e5-424a-9754-41b3f955fea8_step_5_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 202,
+      "validation_target": "确认进入直播间",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a live streaming interface with a video playing, a chat section, and a '关注' (Follow) button, indicating that the user is currently in a live streaming room.",
+      "image_path": "assert_data/326/images/1760540488.242563_10CF9C1SCM002CT_d12ae52b-ea86-450e-95f7-3767566a5965_step_2_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 203,
+      "validation_target": "断言左上角关注按钮显示为粉色心形图标（已关注态）",
+      "ground_truth": false,
+      "prediction": true,
+      "llm_reason": "左上角的粉色心形图标表示用户已关注该主播，符合断言条件。",
+      "image_path": "assert_data/326/images/1760539686.20841_10AF3C018L001RU_471a43a7-3705-4cfb-99ef-ce1b7d6950b1_step_14_3_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 204,
+      "validation_target": "底部导航存在【直播】按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "底部导航栏中存在一个红色圆角矩形按钮，按钮上标有“直播”字样，符合底部导航存在【直播】按钮的验证目标。",
+      "image_path": "assert_data/326/images/1760540222.056252_d56f22f9_e533a93a-73e5-424a-9754-41b3f955fea8_step_3_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 205,
+      "validation_target": "确认活动卡片处于收起态：位于评论区右侧、宽度变窄，仅显示活动图标与名称",
+      "ground_truth": false,
+      "prediction": false,
+      "llm_reason": "活动卡片并未处于收起态。当前活动卡片显示完整，包括活动图标、名称以及相关活动信息，宽度并未变窄。",
+      "image_path": "assert_data/326/images/1760539685.906712_5e21c815_d58db3ea-d238-4aba-98e0-d233a46073ff_step_11_3_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 206,
+      "validation_target": "确认右侧评论区存在活动卡片及其右下角的“收起”按钮（图标为两个对向的箭头），位置应在评论区右侧中下部，卡片外观为窄/宽两态切换控件",
+      "ground_truth": true,
+      "prediction": false,
+      "llm_reason": "右侧评论区不存在活动卡片及其右下角的“收起”按钮（图标为两个对向的箭头）。",
+      "image_path": "assert_data/326/images/1760539685.983276_10CF9C1SCM002CT_ba75e56c-20e7-4a43-83b8-0ff0e808aba4_step_11_3_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 207,
+      "validation_target": "确认已进入直播间，且页面右下角存在展开态的活动卡片（位于评论区右侧，底部显示活动屏，上部显示活动信息）",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面右下角存在展开态的活动卡片，显示了活动信息和评论区右侧的活动屏。",
+      "image_path": "assert_data/326/images/1760539685.906712_5e21c815_d58db3ea-d238-4aba-98e0-d233a46073ff_step_8_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 208,
+      "validation_target": "确认已进入快手App的直播间页面：页面包含顶部房间名/主播信息（如 'GY·园游..' 和观众数/心形图标）、中央大幅直播画面、页面上有弹幕/聊天消息叠加且底部有聊天输入框（含占位文案如“说点什么...”）、右下/底部可见送礼/关注/礼物等直播控件。",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows the top of the screen with the room name 'GY·园游..' and the number of viewers (7951) along with a heart icon. The central part of the screen displays a large live broadcast scene with multiple individuals. There are chat messages and comments overlaid on the screen, and at the bottom, there is a chat input box with the placeholder text '说点什么...'. Additionally, there are icons for sending gifts and following at the bottom right corner.",
+      "image_path": "assert_data/326/images/1760539686.20841_10AF3C018L001RU_471a43a7-3705-4cfb-99ef-ce1b7d6950b1_step_8_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 209,
+      "validation_target": "确认进入了直播间且页面右下角有【城市巅峰赛】的活动卡片",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面右下角确实有一个活动卡片，标题为【城市巅峰赛】，符合验证目标。",
+      "image_path": "assert_data/326/images/1760539784.535036_708dcf31_c18f4bd0-9330-45e4-933a-111c463bf976_step_8_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 210,
+      "validation_target": "确认已进入直播间且页面右下角有展开态的活动卡片（位于评论区右侧，底部显示活动屏/按钮，上部显示活动信息/标题，如“城市巅峰赛冠军”并含“查看更多>”）",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面右下角确实有展开态的活动卡片，显示了“城市巅峰赛冠军”并包含“查看更多>”的链接，符合验证目标。",
+      "image_path": "assert_data/326/images/1760539685.983276_10CF9C1SCM002CT_ba75e56c-20e7-4a43-83b8-0ff0e808aba4_step_7_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 211,
+      "validation_target": "页面包含与“直播”相关的搜索结果（如至少一个带“直播中”标签的直播卡片/封面）",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面中包含多个带“直播中”标签的直播卡片/封面，例如左上角的直播卡片和右上角的直播卡片。",
+      "image_path": "assert_data/326/images/1760539685.906712_5e21c815_d58db3ea-d238-4aba-98e0-d233a46073ff_step_5_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 212,
+      "validation_target": "确认页面中出现搜索结果",
+      "ground_truth": true,
+      "prediction": false,
+      "llm_reason": "页面中没有显示搜索结果，搜索框为空，且没有显示搜索相关的任何内容。",
+      "image_path": "assert_data/326/images/1760539784.535036_708dcf31_c18f4bd0-9330-45e4-933a-111c463bf976_step_5_1_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 213,
+      "validation_target": "确认搜索结果页面出现与“直播”相关的结果：页面顶部搜索框显示“直播”，且可见至少一个带有“直播中”标签的视频卡片或搜索结果列表",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面顶部的搜索框显示“直播”，且页面中有多个带有“直播中”标签的视频卡片，符合验证目标。",
+      "image_path": "assert_data/326/images/1760539686.20841_10AF3C018L001RU_471a43a7-3705-4cfb-99ef-ce1b7d6950b1_step_5_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 214,
+      "validation_target": "确认存在【选择玩法开播】按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在当前屏幕的底部中间位置，有一个红色的矩形按钮，按钮上显示的文字为“选择玩法开播”，这正是验证目标中所要求的按钮。",
+      "image_path": "assert_data/326/images/1760539404.51803_d56f22f9_451b61b7-f222-4015-ab04-88f5ad9404ad_step_6_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 215,
+      "validation_target": "页面包含至少一个带有“直播中”标签的搜索结果卡片（例如页面左上/右上等缩略图角落显示“直播中”角标）",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面左上角和右上角分别显示了带有“直播中”标签的搜索结果卡片。",
+      "image_path": "assert_data/326/images/1760539685.983276_10CF9C1SCM002CT_ba75e56c-20e7-4a43-83b8-0ff0e808aba4_step_4_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 216,
+      "validation_target": "底部导航存在【直播】按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "底部导航栏中存在【直播】按钮，符合验证目标。",
+      "image_path": "assert_data/326/images/1760539404.51803_d56f22f9_451b61b7-f222-4015-ab04-88f5ad9404ad_step_3_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 217,
+      "validation_target": "直播间评论区展示【笑死】表情包评论",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a comment section in a live streaming app with a comment that includes the emoji '😂笑死'. This matches the validation target of displaying a comment with the '笑死' emoji in the live streaming comment area.",
+      "image_path": "assert_data/326/images/1760538471.428423_d56f22f9_6cc9a74b-bfc8-45d8-ba7a-91d5542f6727_step_14_3_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 218,
+      "validation_target": "确认展示\"粉丝团梗表情\"栏同时评论输入框上方【笑死】不展示\"解锁\"字样",
+      "ground_truth": true,
+      "prediction": false,
+      "llm_reason": "当前屏幕中，评论输入框上方的【笑死】表情栏中没有显示'解锁'字样。",
+      "image_path": "assert_data/326/images/1760538471.428423_d56f22f9_6cc9a74b-bfc8-45d8-ba7a-91d5542f6727_step_11_2_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 219,
+      "validation_target": "确认页面包含与“直播”相关的搜索结果：页面至少出现一个带有“直播中”标签的视频卡片或明显的结果列表项",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面中有多个带有“直播中”标签的视频卡片，符合验证目标。",
+      "image_path": "assert_data/326/images/1760538545.097162_10CF9C1SCM002CT_9bc1176f-c8e4-4b09-a8df-f7aa625a31c2_step_5_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 220,
+      "validation_target": "页面显示搜索结果：存在带“直播中”标签的直播卡片或多条直播条目",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面显示了多条带“直播中”标签的直播卡片，符合验证目标。",
+      "image_path": "assert_data/326/images/1760538712.179011_10AF3C018L001RU_a575e888-da11-4d9a-a512-d499db65256e_step_4_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 221,
+      "validation_target": "确认已进入直播间：页面显示直播特有元素，如顶部主播名称/头像（例：GY·园游...）、直播计时（例：00:43）、右侧互动/活动面板（倒计时10:13）、底部聊天输入框占位“说点什么...”、礼物/送礼相关按钮/底部交互控件及滚动弹幕/聊天列表等。",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows the following elements that confirm it is a live streaming room: the top displays the broadcaster's name and avatar (GY·园游...), a live countdown timer (00:43), an interactive panel on the right with a countdown timer (10:13), a chat input box at the bottom with the placeholder text '说点什么...' (Say something...), and gift-related buttons at the bottom. These elements are typical of a live streaming interface.",
+      "image_path": "assert_data/326/images/1760538459.279696_5e21c815_a397bd28-d771-4c6a-be1b-b757d6ee306b_step_8_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 222,
+      "validation_target": "断言直播活动挂件已收起",
+      "ground_truth": true,
+      "prediction": false,
+      "llm_reason": "直播活动挂件（如TVB-o...、+V、小时榜、更多直播等）仍然显示在屏幕顶部，表明直播活动挂件未被收起。",
+      "image_path": "assert_data/326/images/1760538578.194036_6ac9f18e_e7577c85-0abd-4d10-92a8-4eb39744ad4b_step_6_2_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 223,
+      "validation_target": "确认进入直播间页面",
+      "ground_truth": true,
+      "prediction": false,
+      "llm_reason": "当前屏幕显示的是一个直播间的聊天界面，但并未显示直播间的内容，可能是直播间尚未开始或直播内容未加载完成。",
+      "image_path": "assert_data/326/images/1760538471.428423_d56f22f9_6cc9a74b-bfc8-45d8-ba7a-91d5542f6727_step_5_1_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 224,
+      "validation_target": "成功进入直播间",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a live streaming interface with a video playing, chat messages, and user interaction elements, indicating that the user has successfully entered a live stream.",
+      "image_path": "assert_data/326/images/1760538578.194036_6ac9f18e_e7577c85-0abd-4d10-92a8-4eb39744ad4b_step_3_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 225,
+      "validation_target": "确认页面显示搜索结果：页面中出现“全站搜”字样或“搜索更多直播”条目，且不再仅显示占位提示，表示已返回搜索结果",
+      "ground_truth": true,
+      "prediction": false,
+      "llm_reason": "页面中未显示搜索结果，仅显示“未找到搞笑社长发布的相关作品”和“全站搜”字样，但未显示“搜索更多直播”条目，表示搜索结果为空。",
+      "image_path": "assert_data/326/images/1760538459.279696_5e21c815_a397bd28-d771-4c6a-be1b-b757d6ee306b_step_4_1_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 226,
+      "validation_target": "检查当前是否在首页",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The bottom navigation bar shows '首页' (Home) as the active tab, indicating that the current screen is the home page.",
+      "image_path": "assert_data/326/images/1760537911.792877_10AF3C018L001RU_7ab0eb7d-208c-4ce7-be19-1647795b51c4_step_9_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 227,
+      "validation_target": "断言左上角的关注按钮已由红色“关注”按钮变为粉色心形图标",
+      "ground_truth": true,
+      "prediction": false,
+      "llm_reason": "左上角的关注按钮当前显示为粉色心形图标，而不是红色‘关注’按钮。",
+      "image_path": "assert_data/326/images/1760537613.246842_10CF9C1SCM002CT_b4ff2ec1-c52e-4dd0-8092-ed1b89e4ef30_step_11_3_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 228,
+      "validation_target": "确认活动卡片已变为收起态：位于评论区右侧，卡片宽度明显变窄，仅显示活动图标、活动名称和一个“展开”图标（两个反向的箭头），原先的详情/大卡片内容不可见。",
+      "ground_truth": false,
+      "prediction": false,
+      "llm_reason": "活动卡片并未变为收起态。当前活动卡片仍然显示详细内容，包括活动名称、时间、参与人数等信息。卡片宽度并未明显变窄，且“展开”图标并未显示。",
+      "image_path": "assert_data/326/images/1760537613.222785_5e21c815_9ee9e887-302a-47ed-894c-92145ff2c9a2_step_12_3_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 229,
+      "validation_target": "在放映厅tab下红包挂件正常展示",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在放映厅tab下，红包挂件正常展示，显示+153字样，符合验证目标。",
+      "image_path": "assert_data/326/images/1760537966.661358_a8a1dcda_269521b6-3528-4316-85c6-47a297b15202_step_4_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 230,
+      "validation_target": "确认当前位于快手App的直播间页面：屏幕上可见底部聊天输入框占位文案“说点什么...”、多条实时弹幕/聊天消息在画面中滚动显示、右下角有礼物/送礼入口（粉色礼物或加号样式按钮）、以及顶部可见主播信息/关注按钮；以此断言已成功进入直播间",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "当前屏幕显示的是快手App的直播间页面，底部有聊天输入框占位文案“说点什么...”，多条实时弹幕/聊天消息在画面中滚动显示，右下角有粉色礼物或加号样式按钮，顶部可见主播信息/关注按钮。这些元素符合直播间页面的典型特征，因此已成功进入直播间。",
+      "image_path": "assert_data/326/images/1760537613.246842_10CF9C1SCM002CT_b4ff2ec1-c52e-4dd0-8092-ed1b89e4ef30_step_7_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 231,
+      "validation_target": "确认直播间评论区展示【笑死】表情包评论",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在评论区中可以看到一个带有“笑死”表情包的评论，符合验证目标。",
+      "image_path": "assert_data/326/images/1760537277.934337_d56f22f9_13762afb-fe8e-4cf2-aae5-1b92b8335beb_step_16_3_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 232,
+      "validation_target": "确认已进入直播间且页面右下角有展开态的活动卡片（位于评论区右侧，卡片底部显示活动屏并含“点我抢红包”/进度条等交互元素，上部显示活动信息/标题）；同时断言页面为直播间（存在直播计时/主播信息/弹幕或聊天输入框等直播典型元素）",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a live streaming interface with a countdown timer (01:02), a chat input box, and various interactive elements such as a gift box and a plus icon for sending gifts. The right bottom corner contains an expandable activity card with a progress bar and a button labeled '点我抢红包' (click to grab a red envelope). This confirms that the user is in a live stream room with typical live streaming elements.",
+      "image_path": "assert_data/326/images/1760537613.222785_5e21c815_9ee9e887-302a-47ed-894c-92145ff2c9a2_step_8_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 233,
+      "validation_target": "确认页面中出现搜索结果：页面至少显示一个带有“直播中”标签的直播卡片或包含与“直播”关键词相关的搜索结果条目（含缩略图与标题）",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面中显示了四个带有“直播中”标签的直播卡片，每个卡片都包含与“直播”关键词相关的搜索结果条目，包括缩略图和标题。",
+      "image_path": "assert_data/326/images/1760537613.246842_10CF9C1SCM002CT_b4ff2ec1-c52e-4dd0-8092-ed1b89e4ef30_step_4_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 234,
+      "validation_target": "当前页面是超粉团页面",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "当前页面标题为'超粉团'，并且页面内容显示了超粉团成员信息和礼物特权，符合超粉团页面的特征。",
+      "image_path": "assert_data/326/images/1760537614.780021_6ac9f18e_021985ae-d2a6-41d7-ad18-ac1e89bff2ea_step_5_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 235,
+      "validation_target": "确认展示'粉丝团梗表情'栏同时评论输入框上方【笑死】不展示'解锁'字样",
+      "ground_truth": true,
+      "prediction": false,
+      "llm_reason": "当前屏幕中，评论输入框上方的【笑死】表情栏中没有显示'解锁'字样，但粉丝团梗表情栏未在当前截图中显示，因此无法验证是否同时满足条件。",
+      "image_path": "assert_data/326/images/1760537277.934337_d56f22f9_13762afb-fe8e-4cf2-aae5-1b92b8335beb_step_12_2_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 236,
+      "validation_target": "确认搜索结果页面显示与“直播”相关的结果（例如页面中包含“直播中”标签或多条直播卡片）",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows multiple live streaming cards with the label \"直播中\" (Live Streaming) and other indicators such as \"直播\" (Live) and \"新主播\" (New Host). These elements confirm that the search results page is displaying live streaming-related content.",
+      "image_path": "assert_data/326/images/1760537613.222785_5e21c815_9ee9e887-302a-47ed-894c-92145ff2c9a2_step_5_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 237,
+      "validation_target": "成功进入直播间",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a live streaming interface with a user interface element indicating that the user is in a live stream room. The presence of a live streamer's image, chat messages, and other typical live streaming features confirm that the user has successfully entered a live stream room.",
+      "image_path": "assert_data/326/images/1760537614.780021_6ac9f18e_021985ae-d2a6-41d7-ad18-ac1e89bff2ea_step_3_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 238,
+      "validation_target": "确认进入直播间页面",
+      "ground_truth": true,
+      "prediction": false,
+      "llm_reason": "当前屏幕显示的是一个直播间的聊天界面，但没有显示具体的直播间内容或视频流，因此无法确认是否已经进入直播间页面。",
+      "image_path": "assert_data/326/images/1760537277.934337_d56f22f9_13762afb-fe8e-4cf2-aae5-1b92b8335beb_step_5_1_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 239,
+      "validation_target": "当前页面是粉丝团页面",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "当前页面显示的是粉丝团页面，页面顶部有'粉丝团'和'超粉团'选项卡，中间部分展示了TVB-offical的粉丝团信息，底部有'开通粉丝团'按钮，这些都表明当前页面是粉丝团页面。",
+      "image_path": "assert_data/326/images/1760537192.221278_6ac9f18e_a2204f0c-e4a7-4cba-bd5c-a22c32f53be1_step_5_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 240,
+      "validation_target": "成功进入直播间",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a live streaming interface with a video playing, chat messages, and a user interface for interacting with the stream. This indicates that the user has successfully entered a live streaming room.",
+      "image_path": "assert_data/326/images/1760537192.221278_6ac9f18e_a2204f0c-e4a7-4cba-bd5c-a22c32f53be1_step_3_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 241,
+      "validation_target": "确认打开快手APP页面",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows the interface of the Kuaishou app, which includes typical elements such as the search icon, navigation bar, and user interaction icons. The presence of these elements confirms that the app is open and the correct page is displayed.",
+      "image_path": "assert_data/326/images/1760533694.899361_a8a1dcda_666a6c9d-a9a8-4f99-9491-14ff6d4cfeda_step_1_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 242,
+      "validation_target": "礼物面板已打开",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "礼物面板已打开，显示了多个礼物选项，如城市票、小可爱、金钻甜心、啤酒等。",
+      "image_path": "assert_data/326/images/1760533865.251155_6ac9f18e_102e3b1e-44ea-4004-b6fb-dd50d7ee7a98_step_6_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 243,
+      "validation_target": "确认展示\"粉丝团梗表情\"栏同时评论输入框上方【笑死】不展示\"解锁\"字样",
+      "ground_truth": true,
+      "prediction": false,
+      "llm_reason": "当前屏幕中，评论输入框上方的【笑死】表情栏中没有显示'解锁'字样。",
+      "image_path": "assert_data/326/images/1760533392.929903_d56f22f9_65589dbf-3a0e-4669-aadf-af6cb3128106_step_12_2_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 244,
+      "validation_target": "成功进入直播间",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a live streaming interface with a video playing, chat messages, and user interaction elements, indicating that the user has successfully entered a live streaming room.",
+      "image_path": "assert_data/326/images/1760533865.251155_6ac9f18e_102e3b1e-44ea-4004-b6fb-dd50d7ee7a98_step_3_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 245,
+      "validation_target": "断言展示【红包个数不超过群成员个数】且红包数量为3",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "红包个数为3，且提示信息显示红包个数不可超过群成员个数，符合验证目标。",
+      "image_path": "assert_data/326/images/1760532861.498435_f5227529_0f18b528-321d-4e7d-8c96-f5c2a9129b9c_step_16_3_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 246,
+      "validation_target": "确认进入直播间页面",
+      "ground_truth": true,
+      "prediction": false,
+      "llm_reason": "当前屏幕显示的是一个直播间的预览页面，但并未进入直播间。直播间页面通常会有主播的实时视频流，而当前屏幕显示的是一个静态的直播间预览界面，没有视频流。",
+      "image_path": "assert_data/326/images/1760533392.929903_d56f22f9_65589dbf-3a0e-4669-aadf-af6cb3128106_step_5_1_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 247,
+      "validation_target": "确认进入了直播间",
+      "ground_truth": true,
+      "prediction": false,
+      "llm_reason": "当前屏幕显示的是一个娱乐直播平台的页面，但并未明确显示进入了直播间。页面顶部有用户信息和关注按钮，中间有直播间的推广信息，底部有聊天信息和礼物按钮，但没有明确的直播间入口或直播间界面。",
+      "image_path": "assert_data/326/images/1760533290.545223_5e21c815_b06ba191-e599-42fc-ba52-070daeb8aa9e_step_7_2_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 248,
+      "validation_target": "断言展示【改为均分红包】按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在当前屏幕中，可以看到一个灰色文字的按钮，上面写着“当前为拼手气红包，改为均分红包”，这正是验证目标中所要求的按钮。",
+      "image_path": "assert_data/326/images/1760532861.498435_f5227529_0f18b528-321d-4e7d-8c96-f5c2a9129b9c_step_12_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 249,
+      "validation_target": "页面中出现搜索结果",
+      "ground_truth": true,
+      "prediction": false,
+      "llm_reason": "页面中没有出现搜索结果。当前页面显示的是直播列表，没有搜索框或搜索结果的显示。",
+      "image_path": "assert_data/326/images/1760533290.545223_5e21c815_b06ba191-e599-42fc-ba52-070daeb8aa9e_step_4_1_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 250,
+      "validation_target": "断言展示【+】",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The '+' icon is visible in the bottom right corner of the input message bar, indicating that the target condition has been met.",
+      "image_path": "assert_data/326/images/1760532861.498435_f5227529_0f18b528-321d-4e7d-8c96-f5c2a9129b9c_step_9_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 251,
+      "validation_target": "确认活动卡片会变成收起态（依然位于评论区右侧，变窄，只显示活动图标、名称和展开图标（两个反向的箭头））",
+      "ground_truth": false,
+      "prediction": false,
+      "llm_reason": "当前活动卡片并未显示为收起态。活动卡片仍然显示完整，包括活动名称、图标和更多详细信息，没有显示收起态的图标（两个反向的箭头）。",
+      "image_path": "assert_data/326/images/1760532668.910279_10CF9C1SCM002CT_3a001fa1-88a4-4a75-8104-1f524afb0cc2_step_11_3_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 252,
+      "validation_target": "页面中存在【推荐弹幕玩法】文案且【推荐弹幕玩法】下存在 至少两个【立即开播】按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面中存在【推荐弹幕玩法】文案，且【推荐弹幕玩法】下存在四个【立即开播】按钮，满足至少两个【立即开播】按钮的条件。",
+      "image_path": "assert_data/326/images/1760532913.81554_708dcf31_7c68b7e7-d56a-44b6-a8a5-90b4e5f1ab27_step_7_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 253,
+      "validation_target": "确认当前页面是直播间页面",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a live streaming interface with elements such as a profile picture, a list of live programs, chat messages, and a gift button, which are typical features of a live streaming app.",
+      "image_path": "assert_data/326/images/1760532800.44376_10AF3C018L001RU_a8dc78ec-eaac-4bac-aa14-80b37c371e05_step_7_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 254,
+      "validation_target": "断言上方有【弹幕】tab",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在截图的上方，可以看到【弹幕】tab，符合验证目标。",
+      "image_path": "assert_data/326/images/1760532913.81554_708dcf31_7c68b7e7-d56a-44b6-a8a5-90b4e5f1ab27_step_4_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 255,
+      "validation_target": "确认进入了直播间且页面右下角有展开态的活动卡片（位于评论区右侧，底部显示活动屏，上部显示活动信息）",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面右下角有展开态的活动卡片，显示了活动信息和评论区右侧的活动屏。",
+      "image_path": "assert_data/326/images/1760532668.910279_10CF9C1SCM002CT_3a001fa1-88a4-4a75-8104-1f524afb0cc2_step_7_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 256,
+      "validation_target": "礼物面板已打开，页面包含发送按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "礼物面板已打开，页面包含发送按钮",
+      "image_path": "assert_data/326/images/1760532742.001143_6ac9f18e_e7371858-2c96-4733-a504-27cb3809b76a_step_7_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 257,
+      "validation_target": "页面中出现搜索结果",
+      "ground_truth": true,
+      "prediction": false,
+      "llm_reason": "当前页面显示的是直播列表，没有搜索结果。",
+      "image_path": "assert_data/326/images/1760532800.44376_10AF3C018L001RU_a8dc78ec-eaac-4bac-aa14-80b37c371e05_step_4_1_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 258,
+      "validation_target": "确认页面中出现搜索结果",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a list of live streaming content with thumbnails and usernames, indicating that search results are displayed.",
+      "image_path": "assert_data/326/images/1760532668.910279_10CF9C1SCM002CT_3a001fa1-88a4-4a75-8104-1f524afb0cc2_step_4_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 259,
+      "validation_target": "成功进入直播间",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a live streaming interface with a video playing, chat messages, and user interaction elements, indicating that the user has successfully entered a live stream.",
+      "image_path": "assert_data/326/images/1760532742.001143_6ac9f18e_e7371858-2c96-4733-a504-27cb3809b76a_step_3_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 260,
+      "validation_target": "礼物面板已打开",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "礼物面板已打开，显示了多种礼物选项，如城市票、小可爱、金钻甜心、啤酒等。",
+      "image_path": "assert_data/326/images/1760532138.668245_6ac9f18e_04be72f1-5d57-4d72-858c-56f221b767bc_step_5_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 261,
+      "validation_target": "断言成功进入直播间",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a live streaming interface with a video playing, chat messages, and user interaction elements, indicating that the user has successfully entered a live stream.",
+      "image_path": "assert_data/326/images/1760532138.668245_6ac9f18e_04be72f1-5d57-4d72-858c-56f221b767bc_step_3_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 262,
+      "validation_target": "页面中存在【推荐弹幕玩法】文案且【推荐弹幕玩法】下存在 至少两个【立即开播】按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面中存在【推荐弹幕玩法】文案，且【推荐弹幕玩法】下存在四个【立即开播】按钮，满足至少两个【立即开播】按钮的条件。",
+      "image_path": "assert_data/326/images/1760531842.929509_708dcf31_b058009a-d520-4658-8c79-c50dac318b59_step_6_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 263,
+      "validation_target": "红包金额不可低于1快币",
+      "ground_truth": true,
+      "prediction": false,
+      "llm_reason": "当前红包金额设置为0快币，未达到1快币的最低要求。",
+      "image_path": "assert_data/326/images/1760530948.821451_f5227529_5baf4f63-262d-4c23-89f7-040024d68c01_step_24_4_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 264,
+      "validation_target": "上方有【弹幕】tab",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在截图的上方，可以看到【弹幕】tab，符合验证目标。",
+      "image_path": "assert_data/326/images/1760531842.929509_708dcf31_b058009a-d520-4658-8c79-c50dac318b59_step_3_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 265,
+      "validation_target": "断言展示【红包个数不超过群成员个数】且红包数量为3",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "红包个数为3，且提示信息显示红包个数不可超过群成员个数，符合验证目标。",
+      "image_path": "assert_data/326/images/1760530948.821451_f5227529_5baf4f63-262d-4c23-89f7-040024d68c01_step_19_3_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 266,
+      "validation_target": "断言展示【改为均分红包】按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在当前屏幕中，可以看到一个灰色的矩形框内写着'当前为拼手气红包，改为均分红包'，右侧有一个圆形箭头图标，这正是'改为均分红包'按钮的显示方式。",
+      "image_path": "assert_data/326/images/1760530948.821451_f5227529_5baf4f63-262d-4c23-89f7-040024d68c01_step_14_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 267,
+      "validation_target": "确认当前在快手APP主页",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows the home page of the Kuaishou app, as indicated by the navigation bar at the bottom with '首页' (Home) highlighted, and the content displayed is a video post typical of the Kuaishou app's home feed.",
+      "image_path": "assert_data/326/images/1760531119.779519_a8a1dcda_9f0c40f4-dff0-4ee6-b386-c6e474be0571_step_1_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 268,
+      "validation_target": "展示【+】",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The '+' icon is visible in the bottom right corner of the input message bar, indicating that the '+' button is present and meets the specified validation target.",
+      "image_path": "assert_data/326/images/1760530948.821451_f5227529_5baf4f63-262d-4c23-89f7-040024d68c01_step_10_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 269,
+      "validation_target": "页面中存在【推荐弹幕玩法】文案且【推荐弹幕玩法】下存在至少两个【立即开播】按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面中存在【推荐弹幕玩法】文案，且【推荐弹幕玩法】下存在四个【立即开播】按钮，分别对应兵临城下、叫我大圣、烟花大会和刀刀暴击。",
+      "image_path": "assert_data/326/images/1760530996.39837_708dcf31_c5970c42-5192-4492-b490-fdb03d23ab46_step_6_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 270,
+      "validation_target": "上方有【弹幕】tab",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在截图的上方，可以看到【弹幕】tab，符合验证目标。",
+      "image_path": "assert_data/326/images/1760530996.39837_708dcf31_c5970c42-5192-4492-b490-fdb03d23ab46_step_3_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 271,
+      "validation_target": "礼物面板已打开",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "礼物面板已打开，显示了多种礼物选项，如城市票、小可爱、金钻甜心、啤酒等。",
+      "image_path": "assert_data/326/images/1760530389.623597_6ac9f18e_8e492bed-55e3-4f67-ac81-58885ef0ee9c_step_5_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 272,
+      "validation_target": "成功进入直播间",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a live streaming interface with a video playing, chat messages, and user interaction elements, indicating that the user has successfully entered a live stream.",
+      "image_path": "assert_data/326/images/1760530389.623597_6ac9f18e_8e492bed-55e3-4f67-ac81-58885ef0ee9c_step_3_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 273,
+      "validation_target": "断言【道具售卖】后面的开关被蓝色填充，表示已开启",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "道具售卖后面的开关被蓝色填充，表示已开启。",
+      "image_path": "assert_data/326/images/1760528812.903574_d56f22f9_047f3981-01df-4249-9c45-0d8aa4bf173f_step_7_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 274,
+      "validation_target": "断言页面有【赚钱】按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在当前屏幕中，可以看到【赚钱】按钮，其图标是一个圆圈内有竖线的符号，位于屏幕底部功能区的右侧，符合验证目标。",
+      "image_path": "assert_data/326/images/1760528812.903574_d56f22f9_047f3981-01df-4249-9c45-0d8aa4bf173f_step_2_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 275,
+      "validation_target": "断言“选择本次售卖的游戏”弹窗已关闭",
+      "ground_truth": true,
+      "prediction": false,
+      "llm_reason": "当前屏幕显示的是一个直播界面，没有出现‘选择本次售卖的游戏’弹窗。因此，该弹窗并未关闭，不符合验证目标。",
+      "image_path": "assert_data/326/images/1760523753.687585_d56f22f9_2244f438-9cfc-4071-a5bd-d16f646c486c_step_38_6_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 276,
+      "validation_target": "断言页面存在【道具售卖】",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在当前屏幕的底部区域，有一个名为【道具售卖】的选项，其图标是一个购物袋，旁边的文字说明为'wegame'，这符合验证目标中提到的【道具售卖】存在。",
+      "image_path": "assert_data/326/images/1760523753.687585_d56f22f9_2244f438-9cfc-4071-a5bd-d16f646c486c_step_35_5_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 277,
+      "validation_target": "断言当前为快手App直播页面，屏幕中部存在“正在直播”文案/计时提示，且左上角显示“王者荣耀”标签",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "当前屏幕显示为快手App的直播页面，屏幕中部存在“正在直播 00:00:44”的文案/计时提示，左上角显示“王者荣耀”标签。这些信息符合验证目标的要求。",
+      "image_path": "assert_data/326/images/1760523753.687585_d56f22f9_2244f438-9cfc-4071-a5bd-d16f646c486c_step_31_4_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 278,
+      "validation_target": "断言页面展示【卖道具】的按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在当前屏幕中，可以看到【卖道具】按钮位于屏幕底部工具栏的右侧，符合断言要求。",
+      "image_path": "assert_data/326/images/1760523753.687585_d56f22f9_2244f438-9cfc-4071-a5bd-d16f646c486c_step_22_3_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 279,
+      "validation_target": "断言“赚钱”页面中【道具售卖】右侧的开关呈蓝色填充，已处于开启状态",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在截图中，'赚钱'页面中【道具售卖】右侧的开关确实呈蓝色填充，表示已处于开启状态。",
+      "image_path": "assert_data/326/images/1760523753.687585_d56f22f9_2244f438-9cfc-4071-a5bd-d16f646c486c_step_15_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 280,
+      "validation_target": "断言当前“游戏”直播页面包含【赚钱】按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在当前的“游戏”直播页面中，可以看到【赚钱】按钮位于屏幕底部工具栏的右侧，符合验证目标。",
+      "image_path": "assert_data/326/images/1760523753.687585_d56f22f9_2244f438-9cfc-4071-a5bd-d16f646c486c_step_8_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 281,
+      "validation_target": "确认拍摄页左下方魔表入口展示\"小小喵\"魔表素材封面",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在拍摄页面的左下方，有一个带有'魔法'标签的区域，该区域显示了一个带有'小小喵'图案的魔表素材封面。",
+      "image_path": "assert_data/326/images/1760518362.648668_10CF9C1SCM002CT_0c80d7b7-7048-4473-8cc2-41e3452880c2_step_17_7_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 282,
+      "validation_target": "确认面板中该魔表素材为选中态",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在当前屏幕中，蓝色结小喵的魔表素材被红色边框高亮显示，表明该素材已被选中。",
+      "image_path": "assert_data/326/images/1760518362.648668_10CF9C1SCM002CT_0c80d7b7-7048-4473-8cc2-41e3452880c2_step_15_6_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 283,
+      "validation_target": "断言展示【礼物特权x项】文案",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot clearly displays the '礼物特权6项' (Gift Privileges 6 Items) section with detailed descriptions of each privilege, meeting the validation target.",
+      "image_path": "assert_data/326/images/1760518252.35552_708dcf31_2b4db6a9-5d74-42ca-86a3-95531c0d2697_step_15_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 284,
+      "validation_target": "搜索框下方有魔表素材展示",
+      "ground_truth": true,
+      "prediction": false,
+      "llm_reason": "搜索框下方没有魔表素材展示，而是显示了多个带有猫耳滤镜的头像预览。",
+      "image_path": "assert_data/326/images/1760518362.648668_10CF9C1SCM002CT_0c80d7b7-7048-4473-8cc2-41e3452880c2_step_11_5_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 285,
+      "validation_target": "成功加载直播间且直播间左上角存在紫色的【v】按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在当前截图中，直播间左上角确实存在一个紫色的【v】按钮，符合验证目标。",
+      "image_path": "assert_data/326/images/1760518252.35552_708dcf31_2b4db6a9-5d74-42ca-86a3-95531c0d2697_step_13_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 286,
+      "validation_target": "确认打开魔表面板",
+      "ground_truth": true,
+      "prediction": false,
+      "llm_reason": "当前屏幕显示的是一个滤镜和特效选择界面，没有显示魔表面板。",
+      "image_path": "assert_data/326/images/1760518362.648668_10CF9C1SCM002CT_0c80d7b7-7048-4473-8cc2-41e3452880c2_step_7_4_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 287,
+      "validation_target": "视频tab为选中态",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The '视频' tab is highlighted in white, indicating it is the selected tab.",
+      "image_path": "assert_data/326/images/1760518362.648668_10CF9C1SCM002CT_0c80d7b7-7048-4473-8cc2-41e3452880c2_step_5_3_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 288,
+      "validation_target": "确认当前在视频tab下",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows the video tab is selected, as indicated by the highlighted '视频' (Video) button in the bottom navigation bar.",
+      "image_path": "assert_data/326/images/1760518362.648668_10CF9C1SCM002CT_0c80d7b7-7048-4473-8cc2-41e3452880c2_step_4_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 289,
+      "validation_target": "确认底部展示拍摄按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "底部中央位置有一个红色渐变的圆形拍摄按钮，旁边有文字“视频”，这符合底部展示拍摄按钮的验证目标。",
+      "image_path": "assert_data/326/images/1760518362.648668_10CF9C1SCM002CT_0c80d7b7-7048-4473-8cc2-41e3452880c2_step_2_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 290,
+      "validation_target": "成功加载直播间且直播间左上角存在紫色的【v】按钮",
+      "ground_truth": false,
+      "prediction": true,
+      "llm_reason": "在当前截图中，直播间左上角确实存在一个紫色的【v】按钮，符合验证目标。",
+      "image_path": "assert_data/326/images/1760517729.607246_708dcf31_1d862411-8e3d-4f41-bc86-e4dc8905240d_step_1_1_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 291,
+      "validation_target": "断言【选择本次售卖的游戏】弹窗被关闭",
+      "ground_truth": true,
+      "prediction": false,
+      "llm_reason": "当前屏幕显示的是一个直播界面，没有出现【选择本次售卖的游戏】弹窗。因此，该弹窗并未被关闭，不符合断言条件。",
+      "image_path": "assert_data/326/images/1760515740.527383_708dcf31_c604ded5-ef62-4bb1-a5bd-a03cf366d03a_step_39_6_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 292,
+      "validation_target": "页面存在【道具售卖】",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在当前屏幕的底部区域，有一个名为【道具售卖】的选项，其图标是一个购物袋，旁边的文字说明为'wegame'，这符合验证目标中提到的【道具售卖】存在。",
+      "image_path": "assert_data/326/images/1760515740.527383_708dcf31_c604ded5-ef62-4bb1-a5bd-a03cf366d03a_step_36_5_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 293,
+      "validation_target": "存在【正在直播】且 左上角存在【王者荣耀】",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在左上角可以看到【王者荣耀】的标签，且在中间位置显示【正在直播】的状态。",
+      "image_path": "assert_data/326/images/1760515740.527383_708dcf31_c604ded5-ef62-4bb1-a5bd-a03cf366d03a_step_31_4_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 294,
+      "validation_target": "验证当前视频已开始播放且播放控件/进度正常显示",
+      "ground_truth": true,
+      "prediction": false,
+      "llm_reason": "当前屏幕显示的是视频的标题和封面图片，没有播放控件或进度条，因此无法验证视频是否已开始播放或播放控件/进度是否正常显示。",
+      "image_path": "assert_data/326/images/1760516660.203502_3601105H807N81_69f6d7c9-2e76-4799-a745-d309f1bf6544_step_6_3_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 295,
+      "validation_target": "确认已进入快手热榜第一个词条的详情页，且在详情页第一栏中可见至少3个视频卡片缩略图（位于“综合”Tab顶部的横向视频卡片区域应展示>=3个视频）",
+      "ground_truth": true,
+      "prediction": false,
+      "llm_reason": "当前屏幕显示的是快手热榜的搜索结果页面，但并未进入具体词条的详情页。在综合Tab顶部的横向视频卡片区域中，可以看到3个视频卡片缩略图，符合>=3个视频的条件。",
+      "image_path": "assert_data/326/images/1760516660.203502_3601105H807N81_69f6d7c9-2e76-4799-a745-d309f1bf6544_step_4_2_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 296,
+      "validation_target": "页面展示【卖道具】的按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在当前屏幕中，可以看到【卖道具】按钮位于底部工具栏的右侧，符合验证目标。",
+      "image_path": "assert_data/326/images/1760515740.527383_708dcf31_c604ded5-ef62-4bb1-a5bd-a03cf366d03a_step_24_3_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 297,
+      "validation_target": "确认已进入快手App的搜索页面且页面中可见【快手热榜】模块",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows the search page of the Kuaishou app with the '快手热榜' (Kuaishou Hot List) module visible at the top of the screen. This confirms that the user is in the correct app and the specified module is present.",
+      "image_path": "assert_data/326/images/1760516660.203502_3601105H807N81_69f6d7c9-2e76-4799-a745-d309f1bf6544_step_2_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 298,
+      "validation_target": "开关被蓝色填充",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The toggle switch for '道具售卖' (Item Sales) is filled with blue, indicating it is turned on.",
+      "image_path": "assert_data/326/images/1760515740.527383_708dcf31_c604ded5-ef62-4bb1-a5bd-a03cf366d03a_step_18_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 299,
+      "validation_target": "页面有【赚钱】按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在当前屏幕中，可以看到【赚钱】按钮位于屏幕底部功能区的右侧，符合验证目标。",
+      "image_path": "assert_data/326/images/1760515740.527383_708dcf31_c604ded5-ef62-4bb1-a5bd-a03cf366d03a_step_14_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 300,
+      "validation_target": "确认当前为快手App的搜索页面且页面中展示“快手热榜”模块",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "当前屏幕显示的是快手App的搜索页面，页面中确实展示了“快手热榜”模块。",
+      "image_path": "assert_data/326/images/1760516237.035292_3601105H807N81_df2e06de-93bc-45a3-8a9b-b912726d2baa_step_2_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 301,
+      "validation_target": "展示【红包金额不可低于1快币】",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows a red warning message at the top stating '单个红包金额不可低于1快币', which translates to 'The single red envelope amount cannot be less than 1 fast coin'. This matches the validation target.",
+      "image_path": "assert_data/326/images/1760515220.239568_f5227529_1611cd0a-4e3b-4564-827d-9f4c3719b046_step_23_4_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 302,
+      "validation_target": "断言展示【红包个数不超过群成员个数】且红包数量为3",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "红包个数为3，且本群共1人，满足红包个数不超过群成员个数的条件。",
+      "image_path": "assert_data/326/images/1760515220.239568_f5227529_1611cd0a-4e3b-4564-827d-9f4c3719b046_step_17_3_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 303,
+      "validation_target": "断言展示【改为均分红包】按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在当前屏幕中，可以看到一个灰色文字提示框，提示当前为拼手气红包，改为均分红包，并且旁边有一个旋转箭头图标，这符合断言中展示【改为均分红包】按钮的要求。",
+      "image_path": "assert_data/326/images/1760515220.239568_f5227529_1611cd0a-4e3b-4564-827d-9f4c3719b046_step_13_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 304,
+      "validation_target": "断言展示【+】",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The '+' icon is visible in the bottom right corner of the input message bar, indicating that the target condition has been met.",
+      "image_path": "assert_data/326/images/1760515220.239568_f5227529_1611cd0a-4e3b-4564-827d-9f4c3719b046_step_10_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 305,
+      "validation_target": "确认搜索页面下展示【快手热榜】",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在当前屏幕的中间部分，可以看到标签栏中有【快手热榜】，这符合验证目标中提到的确认搜索页面下展示【快手热榜】。",
+      "image_path": "assert_data/326/images/1760515480.593386_3601105H807N81_3cd48b4a-01c8-42f1-bcdc-fbb6f486564f_step_3_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 306,
+      "validation_target": "页面中存在【推荐弹幕玩法】文案且【推荐弹幕玩法】下存在至少两个【立即开播】按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面中存在【推荐弹幕玩法】文案，且【推荐弹幕玩法】下存在四个【立即开播】按钮，满足至少两个【立即开播】按钮的条件。",
+      "image_path": "assert_data/326/images/1760515248.415165_708dcf31_bc4bc3b2-2f69-4d68-9db1-31a9729a5722_step_6_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 307,
+      "validation_target": "上方有【弹幕】tab",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在截图的上方，可以看到【弹幕】tab，符合验证目标。",
+      "image_path": "assert_data/326/images/1760515248.415165_708dcf31_bc4bc3b2-2f69-4d68-9db1-31a9729a5722_step_3_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 308,
+      "validation_target": "在编辑页等待30秒后，顶部中间的音乐胶囊（灰色圆角，含音符图标）显示音乐名称，且文本不是占位文案“选择音乐”或为空",
+      "ground_truth": false,
+      "prediction": false,
+      "llm_reason": "当前屏幕显示的音乐胶囊（灰色圆角，含音符图标）显示的是“选择音乐”，而不是音乐名称。因此，不符合验证目标中提到的条件。",
+      "image_path": "assert_data/326/images/1760514151.884274_10CF9C1SCM002CT_cd7b9455-1020-4185-831a-54b0668906c6_step_10_6_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 309,
+      "validation_target": "确认底部展示\"发瞬间\"按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "底部展示了一个灰色的按钮，按钮上显示的文字为'发瞬间'，并且下方有文字说明'24小时可见'，符合验证目标的要求。",
+      "image_path": "assert_data/326/images/1760514151.884274_10CF9C1SCM002CT_cd7b9455-1020-4185-831a-54b0668906c6_step_9_5_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 310,
+      "validation_target": "确认已进入视频编辑页：页面包含右侧编辑工具（剪辑/美化/封面/魔法/文字/画质增强 等）、顶部“重新拍摄”返回箭头/文字，以及底部粉色“下一步”按钮",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "The screenshot shows the right side with editing tools such as 剪辑 (clip), 美化 (beautify), 封面 (cover), 魔法 (magic), 文字 (text), and 画质增强 (enhance quality). The top left corner contains the text \"重新拍摄\" with a back arrow, and the bottom right corner has a pink \"下一步\" button. These elements match the specified validation target.",
+      "image_path": "assert_data/326/images/1760514151.884274_10CF9C1SCM002CT_cd7b9455-1020-4185-831a-54b0668906c6_step_8_4_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 311,
+      "validation_target": "验证页面底部拍摄模式选项中“视频”项处于选中态（底部四项为：连拍、拍照、视频、文字；期望‘视频’可见且为高亮/选中状态）",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面底部的拍摄模式选项中，'视频'项处于选中状态，显示为高亮状态。",
+      "image_path": "assert_data/326/images/1760514151.884274_10CF9C1SCM002CT_cd7b9455-1020-4185-831a-54b0668906c6_step_5_3_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 312,
+      "validation_target": "断言：页面底部中间展示拍摄按钮（大圆形，中心为红橙渐变、外圈为白色环，位于底部导航上方，左右分别有魔法/滤镜与相册图标作为上下文）",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面底部中间确实展示了一个大圆形的拍摄按钮，其中心为红橙渐变色，外圈为白色环。该按钮位于底部导航上方，左右分别有魔法/滤镜与相册图标作为上下文。这与验证目标完全一致。",
+      "image_path": "assert_data/326/images/1760514151.884274_10CF9C1SCM002CT_cd7b9455-1020-4185-831a-54b0668906c6_step_4_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 313,
+      "validation_target": "确认已进入快手生产拍摄页：页面包含相机取景区域；顶部存在“选择音乐”按钮；右侧竖排工具项包含“翻转”、“倒计时”、“挑战”、“灵感”、“美化”等；底部中间有大圆形录制/快门按钮；底部有模式选择（连拍 / 拍照 / 视频（已选） / 文字）；底部右侧有“相册”入口。若任一要素缺失则判定未进入拍摄页并返回对应缺失要素的屏幕证据。",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面包含相机取景区域；顶部存在“选择音乐”按钮；右侧竖排工具项包含“翻转”、“倒计时”、“挑战”、“灵感”、“美化”等；底部中间有大圆形录制/快门按钮；底部有模式选择（连拍 / 拍照 / 视频（已选） / 文字）；底部右侧有“相册”入口。所有要素均符合快手生产拍摄页的验证目标。",
+      "image_path": "assert_data/326/images/1760514151.884274_10CF9C1SCM002CT_cd7b9455-1020-4185-831a-54b0668906c6_step_3_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 314,
+      "validation_target": "确认当前快手App分享弹窗的第三排（从上往下第3行）包含并可见“复制链接”和“生成海报”按钮/图标",
+      "ground_truth": false,
+      "prediction": true,
+      "llm_reason": "在当前快手App分享弹窗的第三排（从上往下第3行），确实包含并可见“复制链接”和“生成海报”按钮/图标。",
+      "image_path": "assert_data/326/images/1760513356.020763_a8a1dcda_ca1c6c55-2286-47a8-86ec-b0b40637a8d3_step_8_5_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 315,
+      "validation_target": "校验分享弹层中第二排是否展示分享渠道（在弹窗中第二排横向图标行，应包含：私信朋友、微信朋友、微信朋友圈、QQ朋友、QQ空间、新浪微博等任意可见图标及其文案）",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "分享弹层中第二排横向图标行包含私信朋友、微信朋友、微信朋友圈、QQ朋友、QQ空间等图标及其文案，符合验证目标。",
+      "image_path": "assert_data/326/images/1760513356.020763_a8a1dcda_ca1c6c55-2286-47a8-86ec-b0b40637a8d3_step_7_4_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 316,
+      "validation_target": "断言：分享面板已弹出，分享面板顶部第一排展示用户头像（圆形头像或默认占位图），至少显示3个，顺序不限。",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "分享面板已弹出，分享面板顶部第一排展示了用户头像（圆形头像或默认占位图），共有四个头像，满足至少显示3个的条件。",
+      "image_path": "assert_data/326/images/1760513356.020763_a8a1dcda_ca1c6c55-2286-47a8-86ec-b0b40637a8d3_step_6_3_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 317,
+      "validation_target": "确认右侧侧边面板已出现（从屏幕右侧滑出，面板可见菜单项：我的订单、我的钱包、我的群聊、购物车、二维码、扫一扫等）",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "右侧侧边面板已从屏幕右侧滑出，面板中包含菜单项：我的订单、我的钱包、我的群聊、购物车、二维码、扫一扫等，符合验证目标。",
+      "image_path": "assert_data/326/images/1760513356.020763_a8a1dcda_ca1c6c55-2286-47a8-86ec-b0b40637a8d3_step_4_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 318,
+      "validation_target": "确认当前页面为个人主页页面：页面顶部显示昵称“艾热”和头像，显示粉丝数122、关注11、获赞22，页面包含“完善资料”或“添加朋友”按钮及作品/私密/收藏/赞等个人主页元素",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "页面顶部显示昵称“艾热”和头像，显示粉丝数122、关注11、获赞22，页面包含“完善资料”或“添加朋友”按钮及作品/私密/收藏/赞等个人主页元素。",
+      "image_path": "assert_data/326/images/1760513356.020763_a8a1dcda_ca1c6c55-2286-47a8-86ec-b0b40637a8d3_step_2_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 319,
+      "validation_target": "确认屏幕已切换为横屏展示（播放器为横向布局，视频宽度明显大于高度，画面占据中间横向主体）",
+      "ground_truth": true,
+      "prediction": false,
+      "llm_reason": "The screenshot shows a vertical orientation with a landscape view of the game, but the aspect ratio does not meet the criteria of a horizontal layout where the video width is significantly greater than the height. The screen is not fully occupied by a horizontal video.",
+      "image_path": "assert_data/326/images/1760512159.675146_48FYD25515403307_76f5c799-1cac-4b60-811b-6f5bec040bc1_step_18_3_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 320,
+      "validation_target": "确认点击左上角主播头像后出现主播个人资料弹窗",
+      "ground_truth": true,
+      "prediction": false,
+      "llm_reason": "当前屏幕显示的是主播的直播页面，左上角的主播头像并未被点击，因此无法确认点击后是否会出现主播个人资料弹窗。",
+      "image_path": "assert_data/326/images/1760513157.568088_10CF9C1SCM002CT_cad72b6a-d51e-4e2b-bf7e-1ea62a47648d_step_4_1_before.jpg",
+      "correct": false
+    },
+    {
+      "index": 321,
+      "validation_target": "确认当前页面为快手游戏频道，顶部子标签行包含“王者荣耀”标签",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "当前页面显示的是快手游戏频道，顶部子标签行包含“王者荣耀”标签。",
+      "image_path": "assert_data/326/images/1760512159.675146_48FYD25515403307_76f5c799-1cac-4b60-811b-6f5bec040bc1_step_12_2_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 322,
+      "validation_target": "确认点击左上角主播头像后，主播个人资料弹窗已显示；弹窗应包含昵称“招财瑶”、粉丝数“2.9万”、直播获赞“19.5万”，以及“加入粉丝团/主页/关注”等交互入口",
+      "ground_truth": false,
+      "prediction": false,
+      "llm_reason": "点击左上角主播头像后，弹窗并未显示主播个人资料。弹窗中显示的是主播的昵称“招财瑶”、粉丝数“2.9万”、直播获赞“19.5万”，以及“加入粉丝团/主页/关注”等交互入口。但弹窗并未显示主播个人资料，因此不符合验证目标。",
+      "image_path": "assert_data/326/images/1760512504.539332_10CF9C1SCM002CT_9a82af7b-bdae-4cec-96f0-159e920064b7_step_5_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 323,
+      "validation_target": "确认右侧直播广场抽屉浮层顶部同时可见“推荐”和“精选”两个标签页",
+      "ground_truth": true,
+      "prediction": true,
+      "llm_reason": "在右侧直播广场抽屉浮层的顶部，同时可见“推荐”和“精选”两个标签页。",
+      "image_path": "assert_data/326/images/1760512159.675146_48FYD25515403307_76f5c799-1cac-4b60-811b-6f5bec040bc1_step_7_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 324,
+      "validation_target": "视频内容被放大",
+      "ground_truth": false,
+      "prediction": false,
+      "llm_reason": "当前屏幕显示的是一个静态的图片内容，没有视频内容。因此，视频内容被放大的条件不适用。",
+      "image_path": "assert_data/326/images/1760511832.481317_708dcf31_a7446b81-728f-4fb4-8a4f-de3066e191f8_step_7_1_before.jpg",
+      "correct": true
+    },
+    {
+      "index": 325,
+      "validation_target": "确认当前应用是快手 App（原版），而非快手极速版或端外 H5；页面有快手原生底部导航（首页/精选/消息/我）且无浏览器/微信地址栏或分享UI标识。",
+      "ground_truth": true,
+      "prediction": false,
+      "llm_reason": "当前应用界面显示的是中国军视网的视频内容，底部导航栏显示的是快手的原生底部导航（首页/精选/消息/我），但界面顶部的快手标志和底部导航栏的风格不符合快手原生底部导航的特征。因此，无法确认当前应用是快手 App（原版），而非快手极速版或端外 H5。",
+      "image_path": "assert_data/326/images/1760512001.483193_48FYD25515403307_ca38955f-b76a-4c3c-bb25-5070dd97ad6a_step_1_1_before.jpg",
+      "correct": false
+    }
+  ]
+}
